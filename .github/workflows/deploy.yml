@@ -12,6 +12,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: pages
@@ -34,6 +35,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      # GitHub は60日間コミットがないと schedule 実行を自動で無効化する（2026-10-24 に発生）。
+      # 定期実行のたびにワークフローを「有効化」し直して、無効化までの期限をリセットする。
+      - name: Keep scheduled workflow alive
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/deploy.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
 
   deploy:
     needs: build
