@@ -67,6 +67,9 @@ npm run data
 - 外部リンクは原則 `target="_blank"` と `rel="noopener noreferrer"` を付けてください。
 - YouTube、ブログ、論文URLの優先順位は既存実装に合わせてください。結果カードでは `blogUrl` があれば「論文解説」、なければ `paperUrl` を表示します。
 - ルーティングを増やす場合は、静的配信とGitHub Pages fallbackの挙動も確認してください。
+- AdSense のスクリプトは `index.html` にあり、`src/entry-server.tsx` の `PageMeta.noAds` を付けたページ（お問い合わせ・検索・404・法務・運営者情報・執筆者）では、プリレンダリング時に `scripts/prerender.mjs` が取り除きます。本文のないページを増やすときは `noAds: true` を付けてください。
+- 読み物の参考文献は、論文（PubMed・DOI）や公的機関のページに直接リンクしてください。検索結果へのリンク（Google Scholar など）は使いません。`npm run build` が検査し、見つかるとビルドを失敗させます。
+- 結果カードと悩み別ガイドの「関連する読み物・用語解説」は、タグの部分一致で選んでいます（`src/related.ts`）。別の語の一部に一致してしまう組み合わせ（例: 「しつけ」と「寝かしつけ」）は `FALSE_FRIENDS` に足してください。
 - デザイン変更は `src/styles.css` に集約されています。既存の穏やかなトーン、モバイル前提のレイアウト、カードUIに合わせてください。
 - `doc/prompt/` は作業履歴です。機能実装や通常の修正では、必要がない限り更新しないでください。
 

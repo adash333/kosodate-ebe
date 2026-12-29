@@ -2,12 +2,13 @@ import type { AdviceItem } from '../types';
 import { track } from '../analytics';
 import { articles, isPublished, type Article } from '../articles';
 import { terms, type Term } from '../glossary';
+import { tagScore } from '../related';
 
 // アドバイスのタグ・本文から、当サイト内の関連する読み物・用語解説を探す。
 // 外部リンク（YouTube・ブログ）だけで終わらせず、サイト内の回遊動線を作るのが目的。
 function relatedSiteContent(item: AdviceItem): { articles: Article[]; terms: Term[] } {
   const keys = [...new Set(item.tags.filter((t) => t.length >= 2))];
-  const scoreOf = (hay: string) => keys.filter((k) => hay.includes(k)).length;
+  const scoreOf = (hay: string) => tagScore(hay, keys);
 
   const relArticles = articles
     .filter((a) => isPublished(a))

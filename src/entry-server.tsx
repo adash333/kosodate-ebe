@@ -8,6 +8,7 @@ import { terms } from './glossary';
 import { adviceData } from './data';
 import { VIDEO_PAGE_SIZE } from './components/VideoList';
 import { getConsultPages } from './components/Consult';
+import { siteAuthor } from './author';
 
 const SITE = '子育てエビデンス相談室';
 const ORIGIN = 'https://5micro.net';
@@ -26,6 +27,8 @@ export interface PageMeta {
   jsonLd?: string;
   /** true なら robots noindex を付与し、sitemap.xml からも除外する */
   noindex?: boolean;
+  /** true なら AdSense のスクリプトを出力しない（本文のない画面・運営情報・法務ページ） */
+  noAds?: boolean;
   /** OGP画像（未指定ならサイト既定の /ogp.png が使われる） */
   ogImage?: { src: string; width: number; height: number };
 }
@@ -68,32 +71,38 @@ export function getRoutes(): PageMeta[] {
     },
     {
       path: '/company',
+      noAds: true,
       title: `運営者情報｜${SITE}`,
       description: `${SITE}の運営者情報。`,
     },
     {
       path: '/contact',
+      noAds: true,
       title: `お問い合わせ｜${SITE}`,
       description: `${SITE}および合同会社5マイクロへのお問い合わせフォーム。サイトの内容・ご感想・運営へのご連絡はこちらから。`,
     },
     {
       path: '/privacy',
+      noAds: true,
       title: `プライバシーポリシー｜${SITE}`,
       description: `${SITE}のプライバシーポリシー。`,
     },
     {
       path: '/disclaimer',
+      noAds: true,
       title: `免責事項｜${SITE}`,
       description: `${SITE}の免責事項。掲載内容は一般的な情報提供であり、医療・専門的助言に代わるものではありません。`,
     },
     {
       path: '/author',
+      noAds: true,
       title: `執筆・監修者について｜${SITE}`,
       description:
         '当サイトの執筆・監修者（医師・医学博士）の経歴・資格・活動内容と、記事作成のポリシー（学術論文・公的ガイドラインを一次資料とし医師が確認・監修）をご紹介します。',
     },
     {
       path: '/search',
+      noAds: true,
       title: `サイト内検索｜${SITE}`,
       description: '子育ての悩みのキーワードで、読み物・用語解説・論文解説動画をまとめて検索できます。',
       noindex: true,
@@ -114,7 +123,7 @@ export function getRoutes(): PageMeta[] {
         description: clip(a.lead, 200),
         datePublished: a.posted,
         dateModified: a.updated,
-        author: { '@type': 'Organization', name: SITE },
+        author: { '@type': 'Person', name: siteAuthor.name, jobTitle: siteAuthor.title, url: `${ORIGIN}/author/` },
         publisher: { '@type': 'Organization', name: SITE },
         mainEntityOfPage: `${ORIGIN}/articles/${a.slug}/`,
         ...(a.heroImage ? { image: `${ORIGIN}${a.heroImage.src}` } : {}),

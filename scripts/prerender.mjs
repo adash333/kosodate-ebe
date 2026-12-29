@@ -56,9 +56,17 @@ function headTags(meta) {
   return '<!--prerender:start-->\n    ' + tags.join('\n    ') + '\n    <!--prerender:end-->';
 }
 
+// AdSense のスクリプトは、読み物・用語解説・悩み別ガイド・動画一覧・トップなど本文のあるページだけに出す。
+// お問い合わせ・検索・404・法務・運営情報のページ（meta.noAds）からは取り除く。
+const ADSENSE_BLOCK =
+  /\s*<!-- Google AdSense[^>]*-->\s*<script\b[^>]*pagead2\.googlesyndication\.com[^>]*><\/script>/;
+if (!ADSENSE_BLOCK.test(template)) {
+  throw new Error('index.html に AdSense のスクリプトが見つかりません（prerender.mjs の ADSENSE_BLOCK を確認）');
+}
+
 function buildHtml(meta) {
   const body = render(meta.path);
-  let html = template;
+  let html = meta.noAds ? template.replace(ADSENSE_BLOCK, '') : template;
   // <title> 差し替え
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escText(meta.title)}</title>`);
   // description 差し替え
@@ -91,6 +99,7 @@ writeFileSync(
     title: 'ページが見つかりません｜子育てエビデンス相談室',
     description: 'お探しのページは見つかりませんでした。記事一覧・用語解説・サイト内検索からお探しください。',
     noindex: true,
+    noAds: true,
   }),
   'utf8',
 );

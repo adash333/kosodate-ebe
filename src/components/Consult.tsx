@@ -10,6 +10,7 @@ import { articles, isPublished, type Article } from '../articles';
 import { terms, type Term } from '../glossary';
 import { consultIntros, getConsultIntro } from '../consult';
 import { track } from '../analytics';
+import { tagScore } from '../related';
 
 /** sub.id から所属カテゴリとサブカテゴリを引く。 */
 export function findSub(subId: string): { category: Category; sub: SubCategory } | null {
@@ -23,7 +24,7 @@ export function findSub(subId: string): { category: Category; sub: SubCategory }
 /** タグとの一致で関連する読み物・用語解説を選ぶ（ResultCard と同じ発想のページ版）。 */
 function relatedContent(sub: SubCategory): { articles: Article[]; terms: Term[] } {
   const keys = [...new Set(sub.tags.filter((t) => t.length >= 2))];
-  const scoreOf = (hay: string) => keys.filter((k) => hay.includes(k)).length;
+  const scoreOf = (hay: string) => tagScore(hay, keys);
 
   const relArticles = articles
     .filter((a) => isPublished(a))
