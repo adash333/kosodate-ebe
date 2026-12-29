@@ -68,7 +68,8 @@ npm run data
 - YouTube、ブログ、論文URLの優先順位は既存実装に合わせてください。結果カードでは `blogUrl` があれば「論文解説」、なければ `paperUrl` を表示します。
 - ルーティングを増やす場合は、静的配信とGitHub Pages fallbackの挙動も確認してください。
 - AdSense のスクリプトは `index.html` にあり、`src/entry-server.tsx` の `PageMeta.noAds` を付けたページ（お問い合わせ・検索・404・法務・運営者情報・執筆者）では、プリレンダリング時に `scripts/prerender.mjs` が取り除きます。本文のないページを増やすときは `noAds: true` を付けてください。
-- 読み物の参考文献は、論文（PubMed・DOI）や公的機関のページに直接リンクしてください。検索結果へのリンク（Google Scholar など）は使いません。`npm run build` が検査し、見つかるとビルドを失敗させます。
+- 読み物と用語解説の参考文献は、論文（PubMed・DOI）や公的機関・出版社のページに直接リンクしてください。検索結果へのリンク（Google Scholar など）は使いません。`npm run build` が検査し（`src/entry-server.tsx` の `contentProblems()`）、見つかるとビルドを失敗させます。読み物の `relatedTerms` に用語解説にない slug があるときも失敗します。
+- 読み物ページの「原典を探す（Google Scholar）」リンクは、参考文献のリンク先が日本語の解説記事（risan.jpn.org）のときだけ表示します（`src/components/Articles.tsx` の `isCommentary`）。原典に直接リンクしている文献には付けません。
 - 結果カードと悩み別ガイドの「関連する読み物・用語解説」は、タグの部分一致で選んでいます（`src/related.ts`）。別の語の一部に一致してしまう組み合わせ（例: 「しつけ」と「寝かしつけ」）は `FALSE_FRIENDS` に足してください。
 - デザイン変更は `src/styles.css` に集約されています。既存の穏やかなトーン、モバイル前提のレイアウト、カードUIに合わせてください。
 - `doc/prompt/` は作業履歴です。機能実装や通常の修正では、必要がない限り更新しないでください。

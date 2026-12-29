@@ -16,6 +16,11 @@ function linkify(text: string) {
 
 // 現在の記事と関連度が高い記事を最大3件抽出する。
 // タイトル・リードに共通する単語（2文字以上）の数で簡易スコアリング。
+// 参考文献のリンク先が、原典ではなく運営者による日本語の解説記事かどうか。
+function isCommentary(url: string): boolean {
+  return /^https?:\/\/risan\.jpn\.org\//.test(url);
+}
+
 function relatedArticles(current: Article, limit = 3): Article[] {
   const published = articles.filter((a) => isPublished(a) && a.slug !== current.slug);
   const src = (current.title + ' ' + current.lead).split(/[\s、。,.\-・/／\n]+/).filter((t) => t.length >= 2);
@@ -106,11 +111,14 @@ export function ArticleView({ article }: { article: Article }) {
 
       <h3>参考にした研究</h3>
       <p className="refs-note muted">
-        各研究について、日本語の解説記事と、原典（英語論文）を探せる Google Scholar 検索へのリンクを掲載しています。
+        {article.references.some((r) => isCommentary(r.url))
+          ? '論文や公的機関のページに直接リンクしています。日本語の解説記事にリンクしている研究には、原典（英語論文）を探せる Google Scholar 検索へのリンクを添えています。'
+          : '各研究の原典（論文や公的機関のページ）に直接リンクしています。'}
       </p>
       <ul className="refs">
         {article.references.map((r, i) => {
-          // ラベルは「著者名, 年（日本語説明）」形式。説明部分を除いた書誌で原典を検索する。
+          // 原典に直接リンクしている文献には、検索リンクを付けない。
+          // 解説記事へのリンクのときだけ、ラベルの書誌部分（「（」より前）で原典を検索できるようにする。
           const query = r.label.split('（')[0].trim();
           const scholarUrl = `https://scholar.google.com/scholar?q=${encodeURIComponent(query)}`;
           return (
@@ -118,10 +126,14 @@ export function ArticleView({ article }: { article: Article }) {
               <a href={r.url} target="_blank" rel="noopener noreferrer">
                 {r.label}
               </a>
-              <span className="ref-sep"> ／ </span>
-              <a className="ref-scholar" href={scholarUrl} target="_blank" rel="noopener noreferrer">
-                原典を探す（Google Scholar）
-              </a>
+              {isCommentary(r.url) && (
+                <>
+                  <span className="ref-sep"> ／ </span>
+                  <a className="ref-scholar" href={scholarUrl} target="_blank" rel="noopener noreferrer">
+                    原典を探す（Google Scholar）
+                  </a>
+                </>
+              )}
             </li>
           );
         })}

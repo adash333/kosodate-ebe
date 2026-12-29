@@ -168,6 +168,33 @@ export function getRoutes(): PageMeta[] {
   return [...base, consultIndex, ...consultPages, ...videoPages, ...articlePages, ...termPages];
 }
 
+/**
+ * ビルド時の内容検査。問題があれば説明文の配列を返す（prerender.mjs がビルドを失敗させる）。
+ * - 読み物・用語解説の参考文献が検索結果へのリンクになっていないか（一次資料へ直接リンクする決まり）
+ * - 関連用語の slug が用語解説に実在するか
+ */
+export function contentProblems(): string[] {
+  const problems: string[] = [];
+  const termSlugs = new Set(terms.map((t) => t.slug));
+  const searchLink = /scholar\.google\.|google\.[a-z.]+\/search|bing\.com\/search|search\.yahoo\./;
+  for (const a of articles) {
+    for (const r of a.references) {
+      if (!/^https?:\/\//.test(r.url)) problems.push(`${a.slug}: 参考文献のURLが不正です（${r.url}）`);
+      if (searchLink.test(r.url)) problems.push(`${a.slug}: 参考文献が検索結果へのリンクです（${r.label}）`);
+    }
+    for (const t of a.relatedTerms ?? []) {
+      if (!termSlugs.has(t.slug)) problems.push(`${a.slug}: 関連用語 ${t.slug} が用語解説にありません`);
+    }
+  }
+  for (const t of terms) {
+    for (const r of t.references) {
+      if (!/^https?:\/\//.test(r.url)) problems.push(`用語 ${t.slug}: 参考文献のURLが不正です（${r.url}）`);
+      if (searchLink.test(r.url)) problems.push(`用語 ${t.slug}: 参考文献が検索結果へのリンクです（${r.label}）`);
+    }
+  }
+  return problems;
+}
+
 /** 指定パスのページ本文HTMLを返す。 */
 export function render(path: string): string {
   return renderToString(<App path={path} />);

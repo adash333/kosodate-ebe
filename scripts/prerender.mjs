@@ -17,7 +17,14 @@ const DIST = join(ROOT, 'dist');
 const SSR_ENTRY = join(ROOT, 'dist-ssr', 'entry-server.js');
 const ORIGIN = 'https://5micro.net';
 
-const { getRoutes, render } = await import(pathToFileURL(SSR_ENTRY).href);
+const { getRoutes, render, contentProblems } = await import(pathToFileURL(SSR_ENTRY).href);
+
+// 内容検査（検索結果へのリンクになっている参考文献など）。問題があればビルドを止める。
+const problems = contentProblems();
+if (problems.length > 0) {
+  console.error('内容検査で問題が見つかりました:\n' + problems.map((p) => '  - ' + p).join('\n'));
+  process.exit(1);
+}
 
 // テンプレートは vite が出力した dist/index.html。'/' ルートで上書きするため、
 // 再実行時に前回の生成物を拾っても壊れないよう、注入済みの head ブロックと

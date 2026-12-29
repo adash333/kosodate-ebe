@@ -42,7 +42,7 @@ export const terms: Term[] = [
     reading: 'じっこうきのう',
     english: 'Executive Function',
     short: '目標に向けて自分の考えや行動を調整する脳の働き。「抑制」「ワーキングメモリ」「認知の柔軟性」の3つが土台とされ、学力や感情のコントロール、対人関係を支えます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/jikkou-kinou.webp',
       alt: '子どもが計画を立てながらブロックを並べ、実行機能の3つの働きを科学的に表したイラスト',
@@ -96,9 +96,9 @@ export const terms: Term[] = [
       { slug: 'kanjou-control', title: 'かんしゃくとどう向き合うか — 感情のコントロールを育てる3つの土台' },
     ],
     references: [
-      { label: 'Miyake et al., 2000（実行機能の3要素）', url: 'https://scholar.google.com/scholar?q=Miyake+2000+unity+and+diversity+of+executive+functions' },
-      { label: 'Diamond, 2013（実行機能の総説）', url: 'https://scholar.google.com/scholar?q=Diamond+2013+executive+functions+annual+review+psychology' },
-      { label: 'Diamond & Lee, 2011（実行機能を育てる）', url: 'https://scholar.google.com/scholar?q=Diamond+Lee+2011+interventions+executive+function+children' },
+      { label: 'Miyake et al., 2000（実行機能の3要素）', url: 'https://pubmed.ncbi.nlm.nih.gov/10945922/' },
+      { label: 'Diamond, 2013（実行機能の総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/23020641/' },
+      { label: 'Diamond & Lee, 2011（実行機能を育てる）', url: 'https://pubmed.ncbi.nlm.nih.gov/21852486/' },
     ],
   },
   {
@@ -107,7 +107,7 @@ export const terms: Term[] = [
     reading: 'わーきんぐめもり',
     english: 'Working Memory',
     short: '必要な情報を一時的に頭の中に保ちながら使う力。実行機能の柱の一つで、指示の理解・暗算・会話など、学びと生活の土台になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/working-memory.webp',
       alt: '子どもが形や順番を頭に保ちながら考える、ワーキングメモリを科学的に表したイラスト',
@@ -152,9 +152,9 @@ export const terms: Term[] = [
       { slug: 'undou-nou', title: '体を動かすと頭も育つ — 運動・外遊びと学力・集中力のエビデンス' },
     ],
     references: [
-      { label: 'Baddeley & Hitch, 1974 / Baddeley, 2003（ワーキングメモリのモデル）', url: 'https://scholar.google.com/scholar?q=Baddeley+working+memory+model+2003' },
-      { label: 'Gathercole et al., 2004（ワーキングメモリと学習）', url: 'https://scholar.google.com/scholar?q=Gathercole+2004+working+memory+skills+children+learning' },
-      { label: 'Melby-Lervåg & Hulme, 2013（ワーキングメモリ訓練のメタ分析）', url: 'https://scholar.google.com/scholar?q=Melby-Lervag+Hulme+2013+working+memory+training+meta-analysis' },
+      { label: 'Baddeley, 2003（ワーキングメモリのモデル。原型は Baddeley & Hitch, 1974）', url: 'https://pubmed.ncbi.nlm.nih.gov/14523382/' },
+      { label: 'Gathercole et al., 2004（ワーキングメモリと学習）', url: 'https://doi.org/10.1002/acp.934' },
+      { label: 'Melby-Lervåg & Hulme, 2013（ワーキングメモリ訓練のメタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/22612437/' },
     ],
   },
   {
@@ -163,7 +163,7 @@ export const terms: Term[] = [
     reading: 'ないはつてきどうきづけ',
     english: 'Intrinsic Motivation',
     short: 'ごほうびや罰のためではなく、「やること自体が楽しい・やりたい」という内側からのやる気。長続きしやすく、創造性や学びの質を高めます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/naihatsu-douki.webp',
       alt: '子どもが自分から活動を選び、内側からのやる気が明るく広がる様子を表したイラスト',
@@ -210,8 +210,8 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'Deci et al., 1999（報酬と内発的動機づけのメタ分析）', url: 'https://scholar.google.com/scholar?q=Deci+Koestner+Ryan+1999+meta-analysis+rewards+intrinsic+motivation' },
-      { label: 'Ryan & Deci, 2000（内発的・外発的動機づけ）', url: 'https://scholar.google.com/scholar?q=Ryan+Deci+2000+intrinsic+extrinsic+motivations' },
+      { label: 'Deci et al., 1999（報酬と内発的動機づけのメタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/10589297/' },
+      { label: 'Ryan & Deci, 2000（内発的・外発的動機づけ）', url: 'https://pubmed.ncbi.nlm.nih.gov/10620381/' },
     ],
   },
   {
@@ -220,7 +220,7 @@ export const terms: Term[] = [
     reading: 'じこけっていりろん',
     english: 'Self-Determination Theory',
     short: 'やる気の「質」を説明する理論。自律性・有能感・関係性という3つの欲求が満たされると、内側からのやる気と心の健康が育つとされます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/jiko-kettei-riron.webp',
       alt: '子どもが自分で活動を選び、自律性・有能感・関係性を科学的な図で表したイラスト',
@@ -268,8 +268,8 @@ export const terms: Term[] = [
       { slug: 'homekata', title: '「すごい」より効く、子どものほめ方 — 研究でわかった3つのコツ' },
     ],
     references: [
-      { label: 'Ryan & Deci, 2000（自己決定理論）', url: 'https://scholar.google.com/scholar?q=Ryan+Deci+2000+self-determination+theory' },
-      { label: 'Ryan & Deci, 2020（基本的心理欲求）', url: 'https://scholar.google.com/scholar?q=Ryan+Deci+2020+self-determination+theory+basic+psychological+needs' },
+      { label: 'Ryan & Deci, 2000（自己決定理論）', url: 'https://pubmed.ncbi.nlm.nih.gov/11392867/' },
+      { label: 'Ryan & Deci, 2020（基本的心理欲求）', url: 'https://doi.org/10.1016/j.cedpsych.2020.101860' },
     ],
   },
   {
@@ -278,7 +278,7 @@ export const terms: Term[] = [
     reading: 'れじりえんす',
     english: 'Resilience',
     short: '困難や逆境にぶつかっても適応し、立ち直っていく力。生まれつきの才能ではなく、環境や関わりのなかで育つと考えられています。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/resilience.webp',
       alt: 'しなやかに戻る植物と子どもを通して、レジリエンスと保護因子を明るく表したイラスト',
@@ -295,7 +295,7 @@ export const terms: Term[] = [
       {
         heading: 'カギになる「保護因子」',
         body: [
-          'ワーナーら（1993）は、ハワイで約40年にわたり子どもを追跡し、厳しい逆境でもたくましく育った子に共通する要素（保護因子）を見つけました。その代表が、「自分を信じてくれる大人が一人いること」でした。',
+          'ワーナー（1993）は、ハワイ・カウアイ島で1955年に生まれた子どもたちを30年以上にわたって追跡し、厳しい逆境でもたくましく育った子に共通する要素（保護因子）を報告しました。その代表が、「自分を信じてくれる大人が一人いること」でした。',
           '親でなくても、祖父母・先生・コーチなど、誰か一人が安心の土台になれます。',
           'ただし、こうした長期追跡の研究は「関連が見られた」ことを示すもので、何がどの子に効くかを正確に予言できるわけではありません。文化や時代によっても条件は変わるため、研究の知見は「ヒント」として受け取るのが適切です。',
         ],
@@ -329,9 +329,9 @@ export const terms: Term[] = [
       { slug: 'resilience', title: '逆境に強い子を育てる — レジリエンスのエビデンス' },
     ],
     references: [
-      { label: 'Werner, 1993（ハワイ40年追跡・保護因子）', url: 'https://scholar.google.com/scholar?q=Werner+1993+risk+resilience+recovery+Kauai' },
-      { label: 'Masten, 2001（ordinary magic）', url: 'https://scholar.google.com/scholar?q=Masten+2001+ordinary+magic+resilience+development' },
-      { label: 'Durlak et al., 2011（SELと適応）', url: 'https://scholar.google.com/scholar?q=Durlak+2011+social+emotional+learning+meta-analysis' },
+      { label: 'Werner, 1993（カウアイ島の追跡研究・保護因子）', url: 'https://doi.org/10.1017/S095457940000612X' },
+      { label: 'Masten, 2001（ordinary magic）', url: 'https://pubmed.ncbi.nlm.nih.gov/11315249/' },
+      { label: 'Durlak et al., 2011（SELと適応）', url: 'https://pubmed.ncbi.nlm.nih.gov/21291449/' },
     ],
   },
   {
@@ -340,7 +340,7 @@ export const terms: Term[] = [
     reading: 'ぼうかんしゃこうか',
     english: 'Bystander Effect',
     short: '困っている人がいても、その場に人が多いほど、一人ひとりは助けに動きにくくなる心理現象。いじめの場面でも働きます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/boukansha-kouka.webp',
       alt: '困っている子に一人が歩み寄り、周囲の子どもたちと責任の分散を科学的に表したイラスト',
@@ -358,7 +358,7 @@ export const terms: Term[] = [
       {
         heading: 'いじめにおける「傍観者」',
         body: [
-          'いじめは加害者と被害者だけの問題ではありません。ソーンバーグら（2012）は、見て見ぬふりをする傍観は「中立」ではなく結果としていじめを支えてしまうこと、そして傍観者が「擁護者」に変わるといじめが止まりやすいことを示しました。',
+          'いじめは加害者と被害者だけの問題ではありません。見て見ぬふりをする傍観は「中立」ではなく、結果としていじめを支えてしまうことがあると指摘されています。ソーンバーグら（2012）は、9〜15歳の30人への聞き取りから、いじめを見た子が助けに入るかどうかは、その場面をどれくらい深刻と受け止めるか、周りとの関係、「自分にも止められる」という感覚などに左右されると整理しました。',
           '子どもが動けないのは、意地悪だからではありません。「自分も標的になるかも」という不安、「どうすればいいか分からない」という戸惑い、「みんな黙っているから騒ぐことではないのかも」という空気の読み合い。傍観の裏には、こうした自然な心理があります。だからこそ、責めるのではなく「動き方を知っている」ことが助けになります。',
         ],
       },
@@ -385,9 +385,9 @@ export const terms: Term[] = [
       { slug: 'ijime', title: 'いじめにどう向き合うか — カギを握るのは「傍観者」' },
     ],
     references: [
-      { label: 'Darley & Latane, 1968（傍観者効果）', url: 'https://scholar.google.com/scholar?q=Darley+Latane+1968+bystander+intervention+diffusion+of+responsibility' },
-      { label: 'Thornberg, 2012（傍観者か擁護者か）', url: 'https://scholar.google.com/scholar?q=Thornberg+2012+bystander+behavior+bullying' },
-      { label: 'Karna et al., 2011（KiVaプログラム）', url: 'https://scholar.google.com/scholar?q=Karna+2011+KiVa+antibullying+program' },
+      { label: 'Darley & Latané, 1968（傍観者効果）', url: 'https://pubmed.ncbi.nlm.nih.gov/5645600/' },
+      { label: 'Thornberg et al., 2012（傍観者か擁護者か）', url: 'https://pubmed.ncbi.nlm.nih.gov/22900122/' },
+      { label: 'Kärnä et al., 2011（KiVaプログラム）', url: 'https://pubmed.ncbi.nlm.nih.gov/21291444/' },
     ],
   },
   {
@@ -396,7 +396,7 @@ export const terms: Term[] = [
     reading: 'またいこうか',
     english: 'Matthew Effect',
     short: '「持つ者はさらに与えられる」——すでにできる子はさらに伸び、そうでない子との差が時間とともに広がっていく現象。読書でよく知られます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/matthew-effect.webp',
       alt: '読書や学びの小さな差が成長曲線のように広がる、マタイ効果を表したイラスト',
@@ -441,9 +441,9 @@ export const terms: Term[] = [
       { slug: 'yomikikase', title: '読み聞かせと言葉の発達 — 「たくさん話す」より「やり取りする」' },
     ],
     references: [
-      { label: 'Stanovich, 1986（読書のマタイ効果）', url: 'https://scholar.google.com/scholar?q=Stanovich+1986+Matthew+effects+in+reading' },
-      { label: 'Merton, 1968（マタイ効果）', url: 'https://scholar.google.com/scholar?q=Merton+1968+Matthew+effect+in+science' },
-      { label: 'Mol & Bus, 2011（読書量と成績・メタ分析）', url: 'https://scholar.google.com/scholar?q=Mol+Bus+2011+reading+leisure+time+meta-analysis' },
+      { label: 'Stanovich, 1986（読書のマタイ効果）', url: 'https://doi.org/10.1598/RRQ.21.4.1' },
+      { label: 'Merton, 1968（マタイ効果）', url: 'https://pubmed.ncbi.nlm.nih.gov/5634379/' },
+      { label: 'Mol & Bus, 2011（読書量と成績・メタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/21219054/' },
     ],
   },
   {
@@ -452,7 +452,7 @@ export const terms: Term[] = [
     reading: 'しなやかまいんどせっと',
     english: 'Growth Mindset',
     short: '「能力は努力や工夫で伸ばせる」という考え方。「能力は生まれつきで変わらない」とする硬直（固定）マインドセットと対比されます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/growth-mindset.webp',
       alt: '子どもが失敗から工夫して挑戦し、脳と成長のモチーフが広がるイラスト',
@@ -497,9 +497,9 @@ export const terms: Term[] = [
       { slug: 'homekata', title: '「すごい」より効く、子どものほめ方 — 研究でわかった3つのコツ' },
     ],
     references: [
-      { label: 'Dweck, 2006（マインドセット）', url: 'https://scholar.google.com/scholar?q=Dweck+2006+mindset+the+new+psychology+of+success' },
-      { label: 'Mueller & Dweck, 1998（能力ほめと努力ほめ）', url: 'https://scholar.google.com/scholar?q=Mueller+Dweck+1998+praise+intelligence+motivation' },
-      { label: 'Sisk et al., 2018（効果の限界・メタ分析）', url: 'https://scholar.google.com/scholar?q=Sisk+2018+growth+mindset+meta-analysis' },
+      { label: 'Dweck, 2006（マインドセット）', url: 'https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/' },
+      { label: 'Mueller & Dweck, 1998（能力ほめと努力ほめ）', url: 'https://pubmed.ncbi.nlm.nih.gov/9686450/' },
+      { label: 'Sisk et al., 2018（効果の限界・メタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/29505339/' },
     ],
   },
   {
@@ -508,7 +508,7 @@ export const terms: Term[] = [
     reading: 'あんだーまいにんぐこうか',
     english: 'Undermining / Overjustification Effect',
     short: 'もともと楽しんでやっていたことにごほうびを与えると、かえって「自分からやりたい」という意欲が下がってしまう現象。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/undermining-effect.webp',
       alt: '楽しんで絵を描く子どもと外からのごほうびが、やる気の変化として図解されたイラスト',
@@ -552,8 +552,8 @@ export const terms: Term[] = [
       { slug: 'homekata', title: '「すごい」より効く、子どものほめ方 — 研究でわかった3つのコツ' },
     ],
     references: [
-      { label: 'Lepper et al., 1973（過正当化効果）', url: 'https://scholar.google.com/scholar?q=Lepper+Greene+Nisbett+1973+overjustification+intrinsic+interest' },
-      { label: 'Deci et al., 1999（報酬と内発的動機づけ・メタ分析）', url: 'https://scholar.google.com/scholar?q=Deci+Koestner+Ryan+1999+meta-analysis+rewards+intrinsic+motivation' },
+      { label: 'Lepper et al., 1973（過正当化効果）', url: 'https://doi.org/10.1037/h0035519' },
+      { label: 'Deci et al., 1999（報酬と内発的動機づけ・メタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/10589297/' },
     ],
   },
   {
@@ -562,7 +562,7 @@ export const terms: Term[] = [
     reading: 'かんじょうこーちんぐ',
     english: 'Emotion Coaching',
     short: '子どもの感情を「悪いもの」として抑え込ませるのではなく、受け止めて言葉にし、対処を一緒に考える関わり方。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/emotion-coaching.webp',
       alt: '親子が向き合い、感情の泡と脳と心のモチーフで感情コーチングを表したイラスト',
@@ -607,8 +607,8 @@ export const terms: Term[] = [
       { slug: 'kanjou-control', title: 'かんしゃくとどう向き合うか — 感情のコントロールを育てる3つの土台' },
     ],
     references: [
-      { label: 'Gottman et al., 1996（感情コーチング・メタ情動）', url: 'https://scholar.google.com/scholar?q=Gottman+1996+parental+meta-emotion+emotion+coaching' },
-      { label: 'Denham et al., 2003（幼児の感情の力と適応）', url: 'https://scholar.google.com/scholar?q=Denham+2003+preschool+emotional+competence+social' },
+      { label: 'Gottman et al., 1996（感情コーチング・メタ情動）', url: 'https://doi.org/10.1037/0893-3200.10.3.243' },
+      { label: 'Denham et al., 2003（幼児の感情の力と適応）', url: 'https://pubmed.ncbi.nlm.nih.gov/12625448/' },
     ],
   },
   {
@@ -617,7 +617,7 @@ export const terms: Term[] = [
     reading: 'きょうちょうせい',
     english: 'Co-regulation',
     short: '子どもが自分で感情を整える力（自己調整）が育つ前に、まわりの大人が「一緒に落ち着く」ことで支える関わり。自己コントロールの土台になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/co-regulation.webp',
       alt: '親子が一緒に落ち着き、呼吸の波がそろっていく共調整を表したイラスト',
@@ -661,8 +661,8 @@ export const terms: Term[] = [
       { slug: 'kanjou-control', title: 'かんしゃくとどう向き合うか — 感情のコントロールを育てる3つの土台' },
     ],
     references: [
-      { label: 'Rosanbalm & Murray, 2017（共調整）', url: 'https://scholar.google.com/scholar?q=Rosanbalm+Murray+2017+co-regulation+from+birth+through+adolescence' },
-      { label: 'Lieberman et al., 2007（感情のラベリング）', url: 'https://scholar.google.com/scholar?q=Lieberman+2007+putting+feelings+into+words+affect+labeling' },
+      { label: 'Rosanbalm & Murray, 2017（共調整）', url: 'https://acf.gov/opre/report/co-regulation-birth-through-young-adulthood-practice-brief' },
+      { label: 'Lieberman et al., 2007（感情のラベリング）', url: 'https://pubmed.ncbi.nlm.nih.gov/17576282/' },
     ],
   },
   {
@@ -671,7 +671,7 @@ export const terms: Term[] = [
     reading: 'こころのりろん',
     english: 'Theory of Mind',
     short: '相手にも自分とは違う気持ち・考え・知識があると理解し、それを推し量る力。4〜5歳ごろに大きく育ち、対人関係の土台になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/theory-of-mind.webp',
       alt: '二人の子どもが別々の考えを持つ様子を思考の泡で示した、心の理論のイラスト',
@@ -688,7 +688,7 @@ export const terms: Term[] = [
       {
         heading: '「誤信念課題」で調べる',
         body: [
-          '心の理論の発達は、「サリーとアン課題」などの誤信念課題で調べられます。ウィマーとパーナー（1983）が考案したこの課題では、「自分は知っているが相手は知らない」状況を理解できるかを見ます。',
+          '心の理論の発達は、「サリーとアン課題」などの誤信念課題で調べられます。誤信念課題はウィマーとパーナー（1983）が考案したもので、サリーとアン課題は、それをもとにバロン＝コーエンら（1985）が作りました。こうした課題では、「自分は知っているが相手は知らない」状況を理解できるかを見ます。',
           'たとえばサリーとアン課題では、サリーがビー玉をかごに入れて部屋を出た後、アンがビー玉を箱に移します。「戻ってきたサリーはどこを探すかな？」と聞かれて「かご」と答えられるのは、「サリーはビー玉が移されたことを知らない」という、相手の誤った思い込み（誤信念）を理解できているからです。3歳ごろの子は自分が知っている正解につられて「箱」と答えがちですが、これは発達の自然な通過点です。',
           'ウェルマンら（2001）のメタ分析によれば、多くの子はおおむね4〜5歳ごろにこの力が大きく育ちます。',
           'ただし、課題に通るかどうかは、質問の言い回しや子どもの言葉の力にも左右されます。課題の成績だけで「思いやりのある子かどうか」まで分かるわけではない点には注意が必要です。',
@@ -697,7 +697,7 @@ export const terms: Term[] = [
       {
         heading: 'やり取りのなかで育つ',
         body: [
-          '心の理論は、人との関わりのなかで育ちます。ごっこ遊び、絵本での気持ちの会話、そしてきょうだいとのやり取りも役立ちます。ソンら（2018）は、適度なきょうだいげんかが「相手の気持ちを読む力」を育てる面があると示しました。',
+          '心の理論は、人との関わりのなかで育ちます。ごっこ遊び、絵本での気持ちの会話、そしてきょうだいとのやり取りも役立ちます。ソンとヴォリング（2018）は、下の子が生まれた家庭の第一子を追跡し、上の子が赤ちゃんに敵対的にふるまうことが多いほど、1年後の心の理論が低いことを報告しました。ただしこの関連は、親が気持ちや解決のしかたを子どもと話し合うことが少ない家庭に限られていました。けんかそのものより、そのあとの大人の関わり方が関係していそうです。',
           '「○○ちゃんはどう思ったかな？」と相手の気持ちを想像する会話が、この力を後押しします。',
           '日常の場面でいえば、絵本を読みながら「このクマさん、今どんな気持ちだと思う？」と尋ねてみる、おままごとで役になりきって遊ぶ、けんかの後に「妹はどうして泣いたのかな」と一緒に振り返る——といった関わりが挙げられます。「うれしい」「くやしい」「はずかしい」など気持ちを表すことばを、会話のなかで自然に使うことも、心の理解の育ちを支えると考えられています。',
           '一方で、「こうすれば必ず伸びる」と言い切れるほど強い証拠がそろっているわけではありません。心の理論の育ち方は文化や言語によっても表れ方が異なることが報告されており、研究はいまも続いています。日々の会話のなかで気持ちに触れる機会を少し増やす、くらいの気持ちで取り入れるのがちょうどよさそうです。',
@@ -716,9 +716,10 @@ export const terms: Term[] = [
       { slug: 'kyodai', title: 'きょうだい関係の科学 — 出生順位・やきもち・けんかの本当のところ' },
     ],
     references: [
-      { label: 'Wimmer & Perner, 1983（誤信念課題）', url: 'https://scholar.google.com/scholar?q=Wimmer+Perner+1983+beliefs+about+beliefs+false+belief' },
-      { label: 'Wellman et al., 2001（心の理論・メタ分析）', url: 'https://scholar.google.com/scholar?q=Wellman+Cross+Watson+2001+meta-analysis+theory+of+mind+false+belief' },
-      { label: 'Song et al., 2018（きょうだいげんかと心の理論）', url: 'https://scholar.google.com/scholar?q=Song+2018+sibling+conflict+theory+of+mind' },
+      { label: 'Wimmer & Perner, 1983（誤信念課題）', url: 'https://pubmed.ncbi.nlm.nih.gov/6681741/' },
+      { label: 'Baron-Cohen et al., 1985（サリーとアン課題）', url: 'https://pubmed.ncbi.nlm.nih.gov/2934210/' },
+      { label: 'Wellman et al., 2001（心の理論・メタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/11405571/' },
+      { label: 'Song & Volling, 2018（きょうだいげんかと心の理論）', url: 'https://pubmed.ncbi.nlm.nih.gov/29551956/' },
     ],
   },
   {
@@ -727,7 +728,7 @@ export const terms: Term[] = [
     reading: 'しょくもつしんきせいきょうふ',
     english: 'Food Neophobia',
     short: '見慣れない食べ物を警戒して避ける傾向。子どもに多く、ある程度は生まれつき。くり返し経験するなかでやわらいでいきます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/food-neophobia.webp',
       alt: '新しい野菜を慎重に見る子どもと、くり返しの経験で慣れていく過程を表したイラスト',
@@ -747,7 +748,7 @@ export const terms: Term[] = [
         body: [
           '見慣れないものを警戒するのは、有害なものを口にしないための、いわば安全装置だと考えられています。動き回るようになる幼児期に強まるのは、進化的に理にかなった反応とも言われます。',
           'ちょうど自分で歩き回り、手の届くものを口に入れられるようになる時期に警戒心が強まるのは、拾い食いなどの危険から身を守るしくみの名残という見方です。「初めてのものをまず疑う」のは、生き物としてはむしろ健全な反応ともいえます。',
-          'また、コークら（2007）の研究では、新奇性恐怖が強い子ほど野菜や果物の摂取量が少ない傾向が示されています。「嫌いだから食べない」というより、「見慣れないから警戒している」段階の子が多いと考えられます。',
+          'また、クックら（2006）の研究では、新奇性恐怖が強い子ほど野菜や果物の摂取量が少ない傾向が示されています。「嫌いだから食べない」というより、「見慣れないから警戒している」段階の子が多いと考えられます。',
         ],
       },
       {
@@ -773,9 +774,9 @@ export const terms: Term[] = [
       { slug: 'henshoku', title: '子どもの好き嫌い・偏食 — 「無理に食べさせない」が近道なわけ' },
     ],
     references: [
-      { label: 'Wardle et al., 2003（くり返し出すと食べられる）', url: 'https://scholar.google.com/scholar?q=Wardle+2003+modifying+children%27s+food+preferences+exposure' },
-      { label: 'Cooke et al., 2007（食物新奇性恐怖と摂取）', url: 'https://scholar.google.com/scholar?q=Cooke+2007+food+neophobia+fruit+vegetable+intake+children' },
-      { label: 'Birch & Marlin, 1982（くり返しと好みの形成）', url: 'https://scholar.google.com/scholar?q=Birch+Marlin+1982+exposure+food+preference+children' },
+      { label: 'Wardle et al., 2003（くり返し出すと食べられる）', url: 'https://pubmed.ncbi.nlm.nih.gov/12781165/' },
+      { label: 'Cooke et al., 2006（食物新奇性恐怖と摂取）', url: 'https://pubmed.ncbi.nlm.nih.gov/16824218/' },
+      { label: 'Birch & Marlin, 1982（くり返しと好みの形成）', url: 'https://pubmed.ncbi.nlm.nih.gov/7168567/' },
     ],
   },
   {
@@ -784,7 +785,7 @@ export const terms: Term[] = [
     reading: 'でふぉるともーどねっとわーく',
     english: 'Default Mode Network（DMN）',
     short: '課題に集中していない「ぼーっとした」ときに、かえって活発になる脳のネットワーク。記憶の整理、自己理解、人の気持ちの想像などに関わります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/default-mode-network.webp',
       alt: '子どもが静かに考えごとをするそばで、脳のネットワークが明るく広がる様子を表したイラスト',
@@ -830,9 +831,9 @@ export const terms: Term[] = [
       { slug: 'default-mode', title: '「ぼーっとする時間」の脳科学 — デフォルトモードネットワークと子どものこころ' },
     ],
     references: [
-      { label: 'Raichle et al., 2001（デフォルトモードネットワーク）', url: 'https://scholar.google.com/scholar?q=Raichle+2001+a+default+mode+of+brain+function' },
-      { label: 'Immordino-Yang et al., 2012（休息・内省と発達）', url: 'https://scholar.google.com/scholar?q=Immordino-Yang+2012+rest+is+not+idleness+default+mode' },
-      { label: 'Buckner et al., 2008（DMNの総説）', url: 'https://scholar.google.com/scholar?q=Buckner+2008+brain+default+network+anatomy+function' },
+      { label: 'Raichle et al., 2001（デフォルトモードネットワーク）', url: 'https://pubmed.ncbi.nlm.nih.gov/11209064/' },
+      { label: 'Immordino-Yang et al., 2012（休息・内省と発達）', url: 'https://pubmed.ncbi.nlm.nih.gov/26168472/' },
+      { label: 'Buckner et al., 2008（DMNの総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/18400922/' },
     ],
   },
   {
@@ -841,7 +842,7 @@ export const terms: Term[] = [
     reading: 'あいちゃく',
     english: 'Attachment / Secure Base',
     short: '子どもが養育者との間に結ぶ、安心のための情緒的な絆。安心して頼れる「安全基地」があるからこそ、子どもは外の世界へ挑戦できます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/attachment.webp',
       alt: '子どもが安心できる保護者を安全基地にして、少し離れて探索している様子を表したイラスト',
@@ -888,9 +889,9 @@ export const terms: Term[] = [
       { slug: 'aichaku', title: '愛着と「安全基地」 — 子どもの心の土台のつくり方' },
     ],
     references: [
-      { label: 'Bowlby（愛着理論）', url: 'https://scholar.google.com/scholar?q=Bowlby+attachment+theory+secure+base' },
-      { label: 'Ainsworth（ストレンジ・シチュエーション）', url: 'https://scholar.google.com/scholar?q=Ainsworth+strange+situation+patterns+of+attachment' },
-      { label: 'Sroufe et al.（愛着の長期追跡）', url: 'https://scholar.google.com/scholar?q=Sroufe+attachment+development+person+longitudinal' },
+      { label: 'Bowlby, 1969（愛着理論）', url: 'https://www.hachettebookgroup.com/titles/john-bowlby/attachment/9780465005437/' },
+      { label: 'Ainsworth et al., 1978（ストレンジ・シチュエーション）', url: 'https://doi.org/10.4324/9780203758045' },
+      { label: 'Sroufe et al., 2005（愛着の長期追跡）', url: 'https://www.guilford.com/books/The-Development-of-the-Person/Sroufe-Egeland-Carlson-Collins/9781606232491' },
     ],
   },
   {
@@ -899,7 +900,7 @@ export const terms: Term[] = [
     reading: 'えくすぽーじゃー',
     english: 'Exposure',
     short: '不安やこわさを感じる対象に、少しずつ慣れていく方法。避け続けると不安は強まり、小さく近づくほど和らぐ、という原理にもとづきます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/exposure.webp',
       alt: '不安なものに小さな段階で近づき、子どもが少しずつ慣れていく過程を表したイラスト',
@@ -945,9 +946,9 @@ export const terms: Term[] = [
       { slug: 'fuan', title: '子どもの不安・こわがり — 「逃げ道」を作りすぎない関わり' },
     ],
     references: [
-      { label: 'Kendall（小児の不安への認知行動療法）', url: 'https://scholar.google.com/scholar?q=Kendall+child+anxiety+cognitive+behavioral+therapy+exposure' },
-      { label: 'Craske et al.（エクスポージャーの仕組み）', url: 'https://scholar.google.com/scholar?q=Craske+2014+maximizing+exposure+therapy+inhibitory+learning' },
-      { label: 'Rapee（不安と回避）', url: 'https://scholar.google.com/scholar?q=Rapee+childhood+anxiety+avoidance+exposure' },
+      { label: 'Kendall, 1994（小児の不安への認知行動療法）', url: 'https://pubmed.ncbi.nlm.nih.gov/8034812/' },
+      { label: 'Craske et al., 2014（エクスポージャーの仕組み）', url: 'https://pubmed.ncbi.nlm.nih.gov/24864005/' },
+      { label: 'Rapee et al., 2009（不安と回避）', url: 'https://pubmed.ncbi.nlm.nih.gov/19152496/' },
     ],
   },
   {
@@ -956,7 +957,7 @@ export const terms: Term[] = [
     reading: 'てくのふぇらんす',
     english: 'Technoference',
     short: '親がスマホなどに気を取られ、子どもとの関わりが途切れること。日常の小さな中断の積み重ねが、やり取りや子どもの行動に影響しうると報告されています。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/technoference.webp',
       alt: '親子の関わりにスマホ通知が割り込む様子を、明るい科学図解として表したイラスト',
@@ -965,7 +966,7 @@ export const terms: Term[] = [
       {
         heading: 'テクノフェランスとは',
         body: [
-          'テクノフェランス（technoference）は、マクダニエルとラデスキーらによる造語で、「テクノロジー（technology）」と「干渉（interference）」を合わせた言葉です。デジタル機器による、対面の関わりへの割り込み・中断を指します。',
+          'テクノフェランス（technoference）は、マクダニエルらによる造語で、「テクノロジー（technology）」と「干渉（interference）」を合わせた言葉です。デジタル機器による、対面の関わりへの割り込み・中断を指します。',
           '具体的には、子どもと遊んでいる途中で通知を確かめる、食事中にメッセージを返す、話しかけられてもスマホから目を離さない——といった、日常の小さな中断の積み重ねを指します。調査研究では、多くの家庭でこうした中断が日常的に起きていることが報告されています。',
           'これはスマホを責めるための言葉ではありません。育児情報の検索も連絡も家計の管理もスマホで行う時代に、「関わりの中断」という視点から自分の使い方を見直すための概念です。',
           'この言葉が注目される背景には、スマホがテレビなど従来のメディアと違い、「いつでも・どこでも・何度でも」割り込んでくるという特徴があります。ポケットの中の通知は、公園でも食卓でも寝室でも、親の注意を持っていく可能性があります。',
@@ -1000,8 +1001,8 @@ export const terms: Term[] = [
       { slug: 'technoference', title: '親の「ながらスマホ」が子に与えるもの — テクノフェランスを考える' },
     ],
     references: [
-      { label: 'McDaniel & Radesky（テクノフェランス）', url: 'https://scholar.google.com/scholar?q=McDaniel+Radesky+technoference+parent+child+interaction' },
-      { label: 'Radesky et al.（親のモバイル端末使用と関わり）', url: 'https://scholar.google.com/scholar?q=Radesky+caregiver+mobile+device+use+meals+children' },
+      { label: 'McDaniel & Radesky, 2018（テクノフェランス）', url: 'https://pubmed.ncbi.nlm.nih.gov/28493400/' },
+      { label: 'Radesky et al., 2014（親のモバイル端末使用と関わり）', url: 'https://pubmed.ncbi.nlm.nih.gov/24616357/' },
     ],
   },
   {
@@ -1010,7 +1011,7 @@ export const terms: Term[] = [
     reading: 'もでりんぐ',
     english: 'Modeling / Observational Learning',
     short: '子どもが、まわりの人の行動を見て学ぶこと。教えなくても、大人の振る舞いや感情の出し方を見て、まねて身につけていきます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/modeling.webp',
       alt: '子どもが保護者の行動を見てまねる、観察学習のしくみを表したイラスト',
@@ -1056,9 +1057,9 @@ export const terms: Term[] = [
       { slug: 'fuan', title: '子どもの不安・こわがり — 「逃げ道」を作りすぎない関わり' },
     ],
     references: [
-      { label: 'Bandura（社会的学習理論・ボボ人形実験）', url: 'https://scholar.google.com/scholar?q=Bandura+social+learning+theory+Bobo+doll+imitation' },
-      { label: 'Bandura, 1977（社会的学習理論）', url: 'https://scholar.google.com/scholar?q=Bandura+1977+social+learning+theory' },
-      { label: 'Field（恐怖のモデリング学習）', url: 'https://scholar.google.com/scholar?q=Field+children+fear+learning+modeling+vicarious' },
+      { label: 'Bandura et al., 1961（社会的学習理論・ボボ人形実験）', url: 'https://pubmed.ncbi.nlm.nih.gov/13864605/' },
+      { label: 'Bandura, 1977（社会的学習理論）', url: 'https://ci.nii.ac.jp/ncid/BA03004147' },
+      { label: 'Field & Lawson, 2003（こわさを伝える情報の影響）', url: 'https://pubmed.ncbi.nlm.nih.gov/14527528/' },
     ],
   },
   {
@@ -1067,7 +1068,7 @@ export const terms: Term[] = [
     reading: 'すてぃるふぇいすじっけん',
     english: 'Still-Face Experiment',
     short: '親が急に無表情・無反応になると、赤ちゃんが強い不安を示すという古典的な実験。やり取り（応答）が子どもにとっていかに大切かを示します。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/still-face.webp',
       alt: '親子の応答的な関わりと表情の変化を、スティルフェイス実験としてやさしく表したイラスト',
@@ -1113,8 +1114,8 @@ export const terms: Term[] = [
       { slug: 'technoference', title: '親の「ながらスマホ」が子に与えるもの — テクノフェランスを考える' },
     ],
     references: [
-      { label: 'Tronick et al., 1978（スティルフェイス）', url: 'https://scholar.google.com/scholar?q=Tronick+1978+infants+response+to+still+face' },
-      { label: 'Mesman et al.（スティルフェイスのメタ分析）', url: 'https://scholar.google.com/scholar?q=Mesman+still+face+paradigm+meta-analysis+review' },
+      { label: 'Tronick et al., 1978（スティルフェイス）', url: 'https://pubmed.ncbi.nlm.nih.gov/632477/' },
+      { label: 'Mesman et al., 2009（スティルフェイスのメタ分析）', url: 'https://doi.org/10.1016/j.dr.2009.02.001' },
     ],
   },
   {
@@ -1123,7 +1124,7 @@ export const terms: Term[] = [
     reading: 'りんかいき',
     english: 'Critical / Sensitive Period',
     short: 'ある能力が特に育ちやすい時期のこと。「この時期を逃すと手遅れ」と誤解されがちですが、多くは「窓」が緩やかで、過ぎても学べます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/critical-period.webp',
       alt: '子どもの発達の時期ごとの学びやすさを、成長の窓と曲線で表したイラスト',
@@ -1170,9 +1171,9 @@ export const terms: Term[] = [
       { slug: 'bilingual', title: 'バイリンガル・早期英語 — 「早いほど得」は本当か' },
     ],
     references: [
-      { label: 'Hartshorne et al., 2018（言語習得の臨界期）', url: 'https://scholar.google.com/scholar?q=Hartshorne+2018+critical+period+second+language+acquisition' },
-      { label: 'Hensch（臨界期の可塑性）', url: 'https://scholar.google.com/scholar?q=Hensch+critical+period+plasticity+brain' },
-      { label: 'Knudsen（敏感期）', url: 'https://scholar.google.com/scholar?q=Knudsen+sensitive+periods+development+brain+behavior' },
+      { label: 'Hartshorne et al., 2018（言語習得の臨界期）', url: 'https://pubmed.ncbi.nlm.nih.gov/29729947/' },
+      { label: 'Hensch, 2005（臨界期の可塑性）', url: 'https://pubmed.ncbi.nlm.nih.gov/16261181/' },
+      { label: 'Knudsen, 2004（敏感期）', url: 'https://pubmed.ncbi.nlm.nih.gov/15509387/' },
     ],
   },
   {
@@ -1181,7 +1182,7 @@ export const terms: Term[] = [
     reading: 'じせいしん',
     english: 'Self-control',
     short: '目の前の欲求を抑えて、長い目で見て大切なことを選ぶ力。「マシュマロ実験」で知られますが、近年は環境の影響も大きいと分かってきました。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/self-control.webp',
       alt: '子どもが目の前のおやつを待ちながら、自制心を使って落ち着いている様子を表したイラスト',
@@ -1228,9 +1229,9 @@ export const terms: Term[] = [
       { slug: 'souki-kyouiku', title: '早期教育・習い事は得か — 「先取り」より大切な土台' },
     ],
     references: [
-      { label: 'Mischel（マシュマロ実験）', url: 'https://scholar.google.com/scholar?q=Mischel+marshmallow+test+delay+of+gratification' },
-      { label: 'Watts et al., 2018（マシュマロ実験の追試）', url: 'https://scholar.google.com/scholar?q=Watts+2018+revisiting+marshmallow+test+conceptual+replication' },
-      { label: 'Duckworth（自制心とやり抜く力）', url: 'https://scholar.google.com/scholar?q=Duckworth+self-control+grit+academic' },
+      { label: 'Mischel et al., 1972（マシュマロ実験）', url: 'https://pubmed.ncbi.nlm.nih.gov/5010404/' },
+      { label: 'Watts et al., 2018（マシュマロ実験の追試）', url: 'https://pubmed.ncbi.nlm.nih.gov/29799765/' },
+      { label: 'Duckworth & Gross, 2014（自制心とやり抜く力）', url: 'https://pubmed.ncbi.nlm.nih.gov/26855479/' },
     ],
   },
   {
@@ -1239,7 +1240,7 @@ export const terms: Term[] = [
     reading: 'ひにんちのうりょく',
     english: 'Non-cognitive Skills',
     short: 'IQやテストでは測りにくい力の総称。やり抜く力、自制心、意欲、社会性、感情のコントロールなどを含み、将来の幸福や成功と関わるとされます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/hininchi-nouryoku.webp',
       alt: '子どもの粘り強さや協力、感情調整などの非認知能力を星座のように表したイラスト',
@@ -1286,9 +1287,9 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'Heckman（非認知能力・ペリー就学前計画）', url: 'https://scholar.google.com/scholar?q=Heckman+noncognitive+skills+Perry+Preschool+returns' },
-      { label: 'Duckworth & Seligman（自制心・やり抜く力）', url: 'https://scholar.google.com/scholar?q=Duckworth+grit+perseverance+passion+long-term+goals' },
-      { label: 'OECD（社会情動的スキル）', url: 'https://scholar.google.com/scholar?q=OECD+social+and+emotional+skills+well-being' },
+      { label: 'Heckman et al., 2013（非認知能力・ペリー就学前計画）', url: 'https://pubmed.ncbi.nlm.nih.gov/24634518/' },
+      { label: 'Duckworth et al., 2007（自制心・やり抜く力）', url: 'https://pubmed.ncbi.nlm.nih.gov/17547490/' },
+      { label: 'OECD, 2015（社会情動的スキル）', url: 'https://doi.org/10.1787/9789264226159-en' },
     ],
   },
   {
@@ -1297,7 +1298,7 @@ export const terms: Term[] = [
     reading: 'きょうかん',
     english: 'Cognitive / Affective Empathy',
     short: '相手の気持ちを「理解する」認知的共感と、「感じ取る」情動的共感の2つの側面があります。いじめを止める力や思いやりの土台になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/empathy.webp',
       alt: '相手の気持ちを理解し、感じ取る共感の働きを、子ども同士のやり取りと科学図解で表したイラスト',
@@ -1340,9 +1341,9 @@ export const terms: Term[] = [
       { slug: 'ijime', title: 'いじめにどう向き合うか — カギを握るのは「傍観者」' },
     ],
     references: [
-      { label: 'van Noorden et al., 2015（いじめと共感性）', url: 'https://scholar.google.com/scholar?q=van+Noorden+2015+empathy+bullying+roles+children' },
-      { label: 'Eisenberg（共感と向社会的行動）', url: 'https://scholar.google.com/scholar?q=Eisenberg+empathy+related+responding+prosocial+behavior' },
-      { label: 'Decety（共感の神経科学）', url: 'https://scholar.google.com/scholar?q=Decety+empathy+development+neuroscience' },
+      { label: 'van Noorden et al., 2015（いじめと共感性）', url: 'https://pubmed.ncbi.nlm.nih.gov/24894581/' },
+      { label: 'Eisenberg et al., 2010（共感と向社会的行動）', url: 'https://pubmed.ncbi.nlm.nih.gov/21221410/' },
+      { label: 'Decety, 2010（共感の神経科学）', url: 'https://pubmed.ncbi.nlm.nih.gov/20805682/' },
     ],
   },
   {
@@ -1351,7 +1352,7 @@ export const terms: Term[] = [
     reading: 'えすいーえる',
     english: 'Social and Emotional Learning',
     short: '感情の理解・コントロールや、人との関わり方などを意図的に育てる教育の取り組み。心の安定だけでなく、学力にも良い影響があると報告されています。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/sel.webp',
       alt: '子どもたちが感情調整や協力、聞く力を学ぶSELを明るい科学図解で表したイラスト',
@@ -1395,9 +1396,9 @@ export const terms: Term[] = [
       { slug: 'resilience', title: '逆境に強い子を育てる — レジリエンスのエビデンス' },
     ],
     references: [
-      { label: 'Durlak et al., 2011（SELのメタ分析）', url: 'https://scholar.google.com/scholar?q=Durlak+2011+social+emotional+learning+meta-analysis' },
-      { label: 'CASEL（SELの枠組み）', url: 'https://scholar.google.com/scholar?q=CASEL+social+emotional+learning+framework+competencies' },
-      { label: 'Jones & Bouffard（SELの実践）', url: 'https://scholar.google.com/scholar?q=Jones+Bouffard+social+emotional+learning+schools' },
+      { label: 'Durlak et al., 2011（SELのメタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/21291449/' },
+      { label: 'CASEL（SELの枠組み）', url: 'https://casel.org/what-is-sel/' },
+      { label: 'Jones & Bouffard, 2012（SELの実践）', url: 'https://doi.org/10.1002/j.2379-3988.2012.tb00073.x' },
     ],
   },
   {
@@ -1406,7 +1407,7 @@ export const terms: Term[] = [
     reading: 'ふぇーどあうとこうか',
     english: 'Fadeout Effect',
     short: '早期の教育や介入で一度上がった効果が、時間とともに薄れていく現象。「早く始めれば差がつき続ける」とは限らないことを示します。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/fadeout.webp',
       alt: '早期教育の効果が時間とともに変化し、支えのある環境が大切になることを表したイラスト',
@@ -1450,9 +1451,9 @@ export const terms: Term[] = [
       { slug: 'souki-kyouiku', title: '早期教育・習い事は得か — 「先取り」より大切な土台' },
     ],
     references: [
-      { label: 'Protzko, 2015（早期介入とフェードアウト）', url: 'https://scholar.google.com/scholar?q=Protzko+2015+fadeout+effect+intelligence+interventions' },
-      { label: 'Lipsey et al., 2018（テネシー就学前プログラム）', url: 'https://scholar.google.com/scholar?q=Lipsey+2018+Tennessee+voluntary+prekindergarten+effects' },
-      { label: 'Bailey et al.（フェードアウトの仕組み）', url: 'https://scholar.google.com/scholar?q=Bailey+persistence+fadeout+early+childhood+education+interventions' },
+      { label: 'Protzko, 2015（早期介入とフェードアウト）', url: 'https://doi.org/10.1016/j.intell.2015.10.006' },
+      { label: 'Lipsey et al., 2018（テネシー就学前プログラム）', url: 'https://doi.org/10.1016/j.ecresq.2018.03.005' },
+      { label: 'Bailey et al., 2017（フェードアウトの仕組み）', url: 'https://pubmed.ncbi.nlm.nih.gov/29371909/' },
     ],
   },
   {
@@ -1461,7 +1462,7 @@ export const terms: Term[] = [
     reading: 'にんちてきふきょうわ',
     english: 'Cognitive Dissonance',
     short: '自分の考えと行動が矛盾したときに感じる、心の居心地の悪さ。人はこの不快を減らそうと、考えや態度のほうを変えることがあります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/cognitive-dissonance.webp',
       alt: '子どもが矛盾する考えを見つめ、認知的不協和を整理していく様子を表したイラスト',
@@ -1478,9 +1479,9 @@ export const terms: Term[] = [
       {
         heading: '子育てとの関わり',
         body: [
-          'フェスティンガーの古典研究（1959）は、外からの強い理由（報酬）で行動させると、その行動を「好きではない」と感じやすくなることを示しました。逆に、軽い理由づけで自分から選んで行動すると、「自分は好きだからやっている」と捉え直し、態度が内側から変わりやすくなります。',
+          'フェスティンガーとカールスミスの古典研究（1959）では、退屈な作業を「面白かった」と次の人に伝える役を、少ない報酬で引き受けた人のほうが、多い報酬を受け取った人よりも、その作業を面白かったと評価しました。外からの理由が小さいと、「自分は好きだからやった」と捉え直し、態度が内側から変わりやすくなると解釈されています。',
           'これは、強い罰や報酬より、納得して自分で選ぶ関わりのほうが効く、という知見の背景にもなっています。',
-          'アロンソンらの古典的な研究では、おもちゃで遊ばないよう求める際に、強い脅しで禁止された子どもより、軽い言葉で止められた子どものほうが、後になってもそのおもちゃで遊ばない傾向が見られました。強い外圧がないぶん、「自分は遊ばないことを選んだ」と内側から納得したためだと解釈されています。',
+          'アロンソンとカールスミスの古典的な研究（1963）では、おもちゃで遊ばないよう求める際に、強い脅しで禁止された子どもより、軽い言葉で止められた子どものほうが、そのおもちゃの魅力を低く評価するようになりました。フリードマン（1965）の研究では、軽い言葉で止められた子どものほうが、数週間後にもそのおもちゃで遊ばない傾向が見られました。強い外圧がないぶん、「自分は遊ばないことを選んだ」と内側から納得したためだと解釈されています。',
           'ただし、これらは数十年前の限られた場面での実験であり、日常の子育てにどこまで一般化できるかには慎重さが必要です。それでも、「外から強く動かすほど、内側の納得は育ちにくい」という大きな方向性は、自己決定理論など他の研究とも重なる知見です。',
         ],
       },
@@ -1505,9 +1506,10 @@ export const terms: Term[] = [
       { slug: 'homekata', title: '「すごい」より効く、子どものほめ方 — 研究でわかった3つのコツ' },
     ],
     references: [
-      { label: 'Festinger, 1957（認知的不協和理論）', url: 'https://scholar.google.com/scholar?q=Festinger+1957+theory+of+cognitive+dissonance' },
-      { label: 'Festinger & Carlsmith, 1959（不協和の実験）', url: 'https://scholar.google.com/scholar?q=Festinger+Carlsmith+1959+cognitive+consequences+forced+compliance' },
-      { label: 'Aronson（不協和と子どもの行動）', url: 'https://scholar.google.com/scholar?q=Aronson+1963+effect+of+severity+of+threat+devaluation' },
+      { label: 'Festinger, 1957（認知的不協和理論）', url: 'https://doi.org/10.1515/9781503620766' },
+      { label: 'Festinger & Carlsmith, 1959（不協和の実験）', url: 'https://pubmed.ncbi.nlm.nih.gov/13640824/' },
+      { label: 'Aronson & Carlsmith, 1963（不協和と子どもの行動）', url: 'https://doi.org/10.1037/h0039901' },
+      { label: 'Freedman, 1965（軽い禁止と、その後の行動）', url: 'https://doi.org/10.1016/0022-1031(65)90042-9' },
     ],
   },
   {
@@ -1516,7 +1518,7 @@ export const terms: Term[] = [
     reading: 'ほごいんし',
     english: 'Protective Factors',
     short: '逆境のなかでも子どもの育ちを守り、レジリエンスを支える「条件・要因」。信じてくれる大人の存在、感情調整や自己コントロールの力、安心できる環境などを指します。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/protective-factors.webp',
       alt: '子どもを支える関係や環境が保護因子として働く様子を、明るい科学図解で表したイラスト',
@@ -1573,7 +1575,7 @@ export const terms: Term[] = [
       { slug: 'resilience', title: '逆境に強い子を育てる — レジリエンスのエビデンス' },
     ],
     references: [
-      { label: 'Werner, 1993（保護因子と長期追跡）', url: 'https://scholar.google.com/scholar?q=Werner+1993+risk+resilience+protective+factors+Kauai' },
+      { label: 'Werner, 1993（保護因子と長期追跡）', url: 'https://doi.org/10.1017/S095457940000612X' },
       { label: 'Masten, 2001（ordinary magic）', url: 'https://doi.org/10.1037/0003-066X.56.3.227' },
       { label: 'Masten & Coatsworth, 1998（発達環境とコンピテンス）', url: 'https://doi.org/10.1037/0003-066X.53.2.205' },
       { label: 'Rutter, 1987（保護因子とレジリエンスのメカニズム）', url: 'https://doi.org/10.1111/j.1939-0025.1987.tb03541.x' },
@@ -1586,7 +1588,7 @@ export const terms: Term[] = [
     reading: 'めたにんち',
     english: 'Metacognition',
     short: '自分の考えや学び方を、一段上から客観的に見てコントロールする力。「分かっているか」を自分で点検し、やり方を調整する土台になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/metacognition.webp',
       alt: '子どもが自分の考えを見つめ直し、メタ認知で学び方を調整する様子を表したイラスト',
@@ -1627,9 +1629,9 @@ export const terms: Term[] = [
       },
     ],
     references: [
-      { label: 'Flavell, 1979（メタ認知）', url: 'https://scholar.google.com/scholar?q=Flavell+1979+metacognition+cognitive+monitoring' },
-      { label: 'Zimmerman（自己調整学習）', url: 'https://scholar.google.com/scholar?q=Zimmerman+self-regulated+learning+metacognition' },
-      { label: 'Schraw & Dennison（メタ認知の測定）', url: 'https://scholar.google.com/scholar?q=Schraw+Dennison+assessing+metacognitive+awareness' },
+      { label: 'Flavell, 1979（メタ認知）', url: 'https://doi.org/10.1037/0003-066X.34.10.906' },
+      { label: 'Zimmerman, 1989（自己調整学習）', url: 'https://doi.org/10.1037/0022-0663.81.3.329' },
+      { label: 'Schraw & Dennison, 1994（メタ認知の測定）', url: 'https://doi.org/10.1006/ceps.1994.1033' },
     ],
   },
   {
@@ -1638,7 +1640,7 @@ export const terms: Term[] = [
     reading: 'じここうりょくかん',
     english: 'Self-efficacy',
     short: '「自分はこれをやり遂げられそうだ」という見通し・自信。困難に挑む意欲や粘り強さを支えます。自己肯定感（自分への肯定的な感情）とは別の概念です。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/self-efficacy.webp',
       alt: '子どもが小さな成功を積み重ね、自己効力感を育てていく様子を表したイラスト',
@@ -1682,9 +1684,9 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'Bandura, 1977（自己効力感）', url: 'https://scholar.google.com/scholar?q=Bandura+1977+self-efficacy+toward+unifying+theory' },
-      { label: 'Bandura, 1997（自己効力感）', url: 'https://scholar.google.com/scholar?q=Bandura+1997+self-efficacy+the+exercise+of+control' },
-      { label: 'Multon et al.（自己効力感と学業成績）', url: 'https://scholar.google.com/scholar?q=Multon+1991+self-efficacy+academic+outcomes+meta-analysis' },
+      { label: 'Bandura, 1977（自己効力感）', url: 'https://pubmed.ncbi.nlm.nih.gov/847061/' },
+      { label: 'Bandura, 1997（自己効力感）', url: 'https://www.macmillanlearning.com/college/us/product/Self-Efficacy/p/0716728508' },
+      { label: 'Multon et al., 1991（自己効力感と学業成績）', url: 'https://doi.org/10.1037/0022-0167.38.1.30' },
     ],
   },
   {
@@ -1693,7 +1695,7 @@ export const terms: Term[] = [
     reading: 'こうきしん',
     english: 'Curiosity',
     short: '「知りたい」「やってみたい」という心の動き。学びや記憶を後押しし、内発的なやる気の源になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/curiosity.webp',
       alt: '子どもが身近なものを観察し、好奇心から発見していく様子を表したイラスト',
@@ -1734,9 +1736,9 @@ export const terms: Term[] = [
       },
     ],
     references: [
-      { label: 'Loewenstein, 1994（好奇心の情報ギャップ理論）', url: 'https://scholar.google.com/scholar?q=Loewenstein+1994+psychology+of+curiosity+information+gap' },
-      { label: 'Gruber et al., 2014（好奇心と記憶）', url: 'https://scholar.google.com/scholar?q=Gruber+2014+states+of+curiosity+modulate+memory+learning' },
-      { label: 'Kang et al., 2009（好奇心と学習）', url: 'https://scholar.google.com/scholar?q=Kang+2009+wick+in+the+candle+of+learning+curiosity' },
+      { label: 'Loewenstein, 1994（好奇心の情報ギャップ理論）', url: 'https://doi.org/10.1037/0033-2909.116.1.75' },
+      { label: 'Gruber et al., 2014（好奇心と記憶）', url: 'https://pubmed.ncbi.nlm.nih.gov/25284006/' },
+      { label: 'Kang et al., 2009（好奇心と学習）', url: 'https://pubmed.ncbi.nlm.nih.gov/19619181/' },
     ],
   },
   {
@@ -1745,7 +1747,7 @@ export const terms: Term[] = [
     reading: 'じここうていかん',
     english: 'Self-esteem',
     short: '自分を価値ある存在として受け止める、肯定的な感情。大切な土台ですが、「高ければ高いほど良い」わけではないことも分かってきました。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/self-esteem.webp',
       alt: '子どもがありのままの自分を受け止め、自己肯定感を育てていく様子を表したイラスト',
@@ -1789,9 +1791,9 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'Rosenberg（自尊感情）', url: 'https://scholar.google.com/scholar?q=Rosenberg+self-esteem+society+and+the+adolescent+self-image' },
-      { label: 'Baumeister et al., 2003（自尊心と成果のレビュー）', url: 'https://scholar.google.com/scholar?q=Baumeister+2003+does+high+self-esteem+cause+better+performance' },
-      { label: 'Brummelman et al., 2014（過剰なほめ）', url: 'https://scholar.google.com/scholar?q=Brummelman+2014+inflated+praise+children+low+self-esteem' },
+      { label: 'Rosenberg, 1965（自尊感情）', url: 'https://doi.org/10.1515/9781400876136' },
+      { label: 'Baumeister et al., 2003（自尊心と成果のレビュー）', url: 'https://pubmed.ncbi.nlm.nih.gov/26151640/' },
+      { label: 'Brummelman et al., 2014（過剰なほめ）', url: 'https://pubmed.ncbi.nlm.nih.gov/24434235/' },
     ],
   },
   {
@@ -1800,7 +1802,7 @@ export const terms: Term[] = [
     reading: 'しゅたいせい',
     english: 'Agency',
     short: '自分の人生や行動を、自分で考えて選び、動かしていく力・姿勢。「やらされる」のではなく「自分ごと」として取り組む感覚です。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/agency.webp',
       alt: '子どもが自分で選び行動する主体性を、分かれ道と支える大人で表したイラスト',
@@ -1844,9 +1846,9 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'OECD（Education 2030 / 生徒のエージェンシー）', url: 'https://scholar.google.com/scholar?q=OECD+Education+2030+learning+compass+student+agency' },
-      { label: 'Ryan & Deci（自己決定理論・自律性）', url: 'https://scholar.google.com/scholar?q=Ryan+Deci+self-determination+theory+autonomy' },
-      { label: 'Bandura（人間のエージェンシー）', url: 'https://scholar.google.com/scholar?q=Bandura+2001+human+agency+social+cognitive+theory' },
+      { label: 'OECD, 2019（Education 2030 / 生徒のエージェンシー）', url: 'https://www.oecd.org/content/dam/oecd/en/about/projects/edu/education-2040/concept-notes/Student_Agency_for_2030_concept_note.pdf' },
+      { label: 'Ryan & Deci, 2000（自己決定理論・自律性）', url: 'https://pubmed.ncbi.nlm.nih.gov/11392867/' },
+      { label: 'Bandura, 2001（人間のエージェンシー）', url: 'https://pubmed.ncbi.nlm.nih.gov/11148297/' },
     ],
   },
   {
@@ -1855,7 +1857,7 @@ export const terms: Term[] = [
     reading: 'すとれすとこーぴんぐ',
     english: 'Stress and Coping',
     short: 'ストレスにどう対処するか（コーピング）の考え方。出来事そのものより、「どう捉え、どう対処するか」が、ストレスの影響を左右します。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/coping.webp',
       alt: '子どもがストレスに気づき、深呼吸や相談でコーピングしていく様子を表したイラスト',
@@ -1906,9 +1908,9 @@ export const terms: Term[] = [
       { slug: 'kanjou-control', title: 'かんしゃくとどう向き合うか — 感情のコントロールを育てる3つの土台' },
     ],
     references: [
-      { label: 'Lazarus & Folkman, 1984（ストレスとコーピング）', url: 'https://scholar.google.com/scholar?q=Lazarus+Folkman+1984+stress+appraisal+and+coping' },
-      { label: 'Shonkoff et al.（毒性ストレス）', url: 'https://scholar.google.com/scholar?q=Shonkoff+toxic+stress+childhood+development' },
-      { label: 'Compas et al.（子どものコーピング）', url: 'https://scholar.google.com/scholar?q=Compas+coping+with+stress+during+childhood+adolescence' },
+      { label: 'Lazarus & Folkman, 1984（ストレスとコーピング）', url: 'https://books.google.com/books?id=i-ySQQuUpr8C' },
+      { label: 'Shonkoff et al., 2012（毒性ストレス）', url: 'https://pubmed.ncbi.nlm.nih.gov/22201156/' },
+      { label: 'Compas et al., 2001（子どものコーピング）', url: 'https://pubmed.ncbi.nlm.nih.gov/11271757/' },
     ],
   },
   {
@@ -1917,7 +1919,7 @@ export const terms: Term[] = [
     reading: 'はったつしょうがい',
     english: 'Neurodevelopmental Disorders',
     short: '生まれつきの脳の働き方の特性により、発達の現れ方に凸凹（得意・不得意の差）が見られる状態の総称。現在は「神経発達症」とも呼ばれ、ASD・ADHD・限局性学習症などを含みます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/developmental-disorders.webp',
       alt: '子どもたちの発達の多様な特性と、それぞれに合った支援環境を明るい科学図解で表したイラスト',
@@ -1970,9 +1972,9 @@ export const terms: Term[] = [
       },
     ],
     references: [
-      { label: 'American Psychiatric Association, DSM-5（神経発達症）', url: 'https://scholar.google.com/scholar?q=DSM-5+neurodevelopmental+disorders+classification' },
-      { label: 'Thapar et al.（神経発達症の総説）', url: 'https://scholar.google.com/scholar?q=Thapar+neurodevelopmental+disorders+review' },
-      { label: '日本小児神経学会（神経発達症）', url: 'https://scholar.google.com/scholar?q=神経発達症+発達障害+概念+小児神経' },
+      { label: 'American Psychiatric Association, DSM-5, 2013（神経発達症）', url: 'https://doi.org/10.1176/appi.books.9780890425596' },
+      { label: 'Thapar et al., 2017（神経発達症の総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/27979720/' },
+      { label: '日本小児神経学会（神経発達症）', url: 'https://www.childneuro.jp/general/6578/' },
     ],
   },
   {
@@ -1981,7 +1983,7 @@ export const terms: Term[] = [
     reading: 'じへいすぺくとらむしょう',
     english: 'Autism Spectrum Disorder',
     short: '対人コミュニケーションのスタイルや、興味・感覚の現れ方に特性がある状態。「スペクトラム（連続体）」と呼ばれ、現れ方は一人ひとり大きく異なります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/asd.webp',
       alt: '子どもの興味や感覚、コミュニケーションの特性を、穏やかな支援環境とともに表したイラスト',
@@ -2042,9 +2044,9 @@ export const terms: Term[] = [
       },
     ],
     references: [
-      { label: 'American Psychiatric Association, DSM-5（ASD）', url: 'https://scholar.google.com/scholar?q=DSM-5+autism+spectrum+disorder+criteria' },
-      { label: 'Lord et al.（自閉スペクトラム症の総説）', url: 'https://scholar.google.com/scholar?q=Lord+autism+spectrum+disorder+Lancet+review' },
-      { label: 'CDC（自閉スペクトラム症）', url: 'https://scholar.google.com/scholar?q=CDC+autism+spectrum+disorder+prevalence+children' },
+      { label: 'American Psychiatric Association, DSM-5, 2013（ASD）', url: 'https://doi.org/10.1176/appi.books.9780890425596' },
+      { label: 'Lord et al., 2018（自閉スペクトラム症の総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/30078460/' },
+      { label: 'CDC（自閉スペクトラム症）', url: 'https://www.cdc.gov/autism/about/index.html' },
       { label: 'CDC（ASDの教育的アプローチ）', url: 'https://www.cdc.gov/autism/treatment/index.html' },
     ],
   },
@@ -2054,7 +2056,7 @@ export const terms: Term[] = [
     reading: 'えーでぃーえいちでぃー',
     english: 'Attention-Deficit / Hyperactivity Disorder',
     short: '不注意（集中の持続が難しい）、多動・衝動性といった特性が、年齢に比べて強く、生活に影響している状態。脳の発達特性で、しつけの問題ではありません。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/adhd.webp',
       alt: '注意の調整や活動量の特性を、見通しや休憩などの支援とともに明るく表したイラスト',
@@ -2115,9 +2117,9 @@ export const terms: Term[] = [
       },
     ],
     references: [
-      { label: 'American Psychiatric Association, DSM-5（ADHD）', url: 'https://scholar.google.com/scholar?q=DSM-5+ADHD+attention+deficit+hyperactivity+criteria' },
-      { label: 'Faraone et al.（ADHDの総説）', url: 'https://scholar.google.com/scholar?q=Faraone+attention-deficit+hyperactivity+disorder+nature+reviews' },
-      { label: 'Barkley（ADHDと実行機能）', url: 'https://scholar.google.com/scholar?q=Barkley+ADHD+executive+functions+self-regulation' },
+      { label: 'American Psychiatric Association, DSM-5, 2013（ADHD）', url: 'https://doi.org/10.1176/appi.books.9780890425596' },
+      { label: 'Faraone et al., 2015（ADHDの総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/27189265/' },
+      { label: 'Barkley, 1997（ADHDと実行機能）', url: 'https://pubmed.ncbi.nlm.nih.gov/9000892/' },
       { label: 'CDC（ADHDの学校での支援）', url: 'https://www.cdc.gov/adhd/treatment/classroom.html' },
     ],
   },
@@ -2127,7 +2129,7 @@ export const terms: Term[] = [
     reading: 'げんきょくせいがくしゅうしょう',
     english: 'Learning Disabilities / Specific Learning Disorder',
     short: '全体の知的な発達に遅れがないのに、読み・書き・計算など特定の領域の学習に著しい困難がある状態。「努力不足」ではなく、脳の情報処理の特性です。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/ld.webp',
       alt: '読み書きや計算などの学び方の違いに合わせて、支援ツールで学ぶ子どもを表したイラスト',
@@ -2188,9 +2190,9 @@ export const terms: Term[] = [
       },
     ],
     references: [
-      { label: 'American Psychiatric Association, DSM-5（限局性学習症）', url: 'https://scholar.google.com/scholar?q=DSM-5+specific+learning+disorder+criteria' },
-      { label: 'Snowling & Hulme（ディスレクシアの研究）', url: 'https://scholar.google.com/scholar?q=Snowling+Hulme+dyslexia+reading+development' },
-      { label: 'Peterson & Pennington（学習症の総説）', url: 'https://scholar.google.com/scholar?q=Peterson+Pennington+developmental+dyslexia+learning+disorders' },
+      { label: 'American Psychiatric Association, 2013, DSM-5（限局性学習症）', url: 'https://doi.org/10.1176/appi.books.9780890425596' },
+      { label: 'Snowling & Hulme, 2012（ディスレクシアの研究）', url: 'https://pubmed.ncbi.nlm.nih.gov/22141434/' },
+      { label: 'Peterson & Pennington, 2012（学習症の総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/22513218/' },
       { label: 'International Dyslexia Association（ディスレクシアと支援）', url: 'https://dyslexiaida.org/' },
     ],
   },
@@ -2200,7 +2202,7 @@ export const terms: Term[] = [
     reading: 'ぎふてっど',
     english: 'Giftedness',
     short: '同年齢の子に比べて、特定の領域で著しく高い能力を示す状態。教育上の概念で、医学的な診断ではありません。才能と困難を併せ持つ「2E」もあります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/gifted.webp',
       alt: '子どもの深い好奇心や高い能力と、適切な挑戦や支援の必要性を表したイラスト',
@@ -2265,9 +2267,9 @@ export const terms: Term[] = [
       { slug: 'hitori-jikan', title: 'ひとりが好きな子は心配？— 「賢い人ほど一人を好む」説と、ひとり時間のエビデンス' },
     ],
     references: [
-      { label: 'Renzulli / Gagné（ギフテッドのモデル）', url: 'https://scholar.google.com/scholar?q=Renzulli+Gagne+giftedness+definition+model' },
-      { label: 'Reis & Renzulli（ギフテッド教育）', url: 'https://scholar.google.com/scholar?q=Reis+Renzulli+gifted+talented+education+research' },
-      { label: 'Baum（2E・twice-exceptional）', url: 'https://scholar.google.com/scholar?q=twice-exceptional+gifted+learning+disabilities+Baum' },
+      { label: 'Gagné, 1985（ギフテッドのモデル。Renzulli の三輪モデルを検討）', url: 'https://doi.org/10.1177/001698628502900302' },
+      { label: 'Reis & Renzulli, 2010（ギフテッド教育）', url: 'https://doi.org/10.1016/j.lindif.2009.10.012' },
+      { label: 'Baum et al., 2017（2E・twice-exceptional）', url: 'https://doi.org/10.4324/9781003239147' },
       { label: 'NAGC（ギフテッド教育と支援）', url: 'https://nagc.org/' },
     ],
   },
@@ -2277,7 +2279,7 @@ export const terms: Term[] = [
     reading: 'えいちえすぴー',
     english: 'Highly Sensitive Person / Sensory Processing Sensitivity',
     short: '周囲の刺激や他者の感情を、人より深く・強く受け取りやすい性格特性。アーロンが提唱した「感覚処理感受性（SPS）」のことで、医学的な診断や障害ではありません。',
-    updated: '2026-06-13',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/hsp.webp',
       alt: '子どもが光や音、感情などの繊細な刺激を深く受け取る感覚処理感受性を表したイラスト',
@@ -2333,11 +2335,11 @@ export const terms: Term[] = [
       { slug: 'hitori-jikan', title: 'ひとりが好きな子は心配？— 「賢い人ほど一人を好む」説と、ひとり時間のエビデンス' },
     ],
     references: [
-      { label: 'Aron & Aron, 1997（感覚処理感受性）', url: 'https://scholar.google.com/scholar?q=Aron+1997+sensory+processing+sensitivity+highly+sensitive+person' },
-      { label: 'Greven et al., 2019（SPSの総説）', url: 'https://scholar.google.com/scholar?q=Greven+2019+sensory+processing+sensitivity+review+critical' },
-      { label: 'Dunn, 1997（感覚処理パターンのモデル）', url: 'https://scholar.google.com/scholar?q=Dunn+1997+impact+of+sensory+processing+abilities+daily+lives+children+families' },
-      { label: 'Zimmer & Desch, 2012（感覚統合療法への慎重な見方）', url: 'https://scholar.google.com/scholar?q=Zimmer+Desch+2012+sensory+integration+therapies+children+developmental+behavioral+disorders' },
-      { label: 'Pluess（環境感受性）', url: 'https://scholar.google.com/scholar?q=Pluess+environmental+sensitivity+children+differential+susceptibility' },
+      { label: 'Aron & Aron, 1997（感覚処理感受性）', url: 'https://pubmed.ncbi.nlm.nih.gov/9248053/' },
+      { label: 'Greven et al., 2019（SPSの総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/30639671/' },
+      { label: 'Dunn, 1997（感覚処理パターンのモデル）', url: 'https://doi.org/10.1097/00001163-199704000-00005' },
+      { label: 'Zimmer & Desch, 2012（感覚統合療法への慎重な見方）', url: 'https://pubmed.ncbi.nlm.nih.gov/22641765/' },
+      { label: 'Pluess, 2015（環境感受性）', url: 'https://doi.org/10.1111/cdep.12120' },
     ],
   },
   {
@@ -2346,7 +2348,7 @@ export const terms: Term[] = [
     reading: 'せいじつせい',
     english: 'Conscientiousness',
     short: '責任感、計画性、粘り強さ、約束を守る力などを含む性格特性。Big Fiveの一つで、学業や仕事、健康行動とも関わるとされます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/conscientiousness.webp',
       alt: '子どもが計画を立て、約束や手順を大切にしながら取り組む誠実性を表したイラスト',
@@ -2396,9 +2398,9 @@ export const terms: Term[] = [
       { slug: 'otetsudai', title: 'お手伝い・家事参加が子どもを伸ばす' },
     ],
     references: [
-      { label: 'Roberts et al.（誠実性の発達と成果）', url: 'https://scholar.google.com/scholar?q=Roberts+conscientiousness+development+life+outcomes' },
-      { label: 'John & Srivastava（Big Five特性）', url: 'https://scholar.google.com/scholar?q=John+Srivastava+Big+Five+trait+taxonomy+conscientiousness' },
-      { label: 'Duckworth & Seligman（自制心と学業）', url: 'https://scholar.google.com/scholar?q=Duckworth+Seligman+self-discipline+outdoes+IQ+academic+performance' },
+      { label: 'Roberts et al., 2014（誠実性の発達と成果）', url: 'https://pubmed.ncbi.nlm.nih.gov/23276130/' },
+      { label: 'John & Srivastava, 1999（Big Five特性）', url: 'https://ci.nii.ac.jp/ncid/BA4361011X' },
+      { label: 'Duckworth & Seligman, 2005（自制心と学業）', url: 'https://pubmed.ncbi.nlm.nih.gov/16313657/' },
     ],
   },
   {
@@ -2407,7 +2409,7 @@ export const terms: Term[] = [
     reading: 'ぐりっと',
     english: 'Grit',
     short: '長期目標に向かう情熱と粘り強さ。成果と関連するとされますが、誠実性との重なりや、努力だけを強調しすぎる危うさも指摘されています。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/grit.webp',
       alt: '子どもが長い道のりを小さな一歩で進み、やり抜く力を育てる様子を表したイラスト',
@@ -2463,9 +2465,9 @@ export const terms: Term[] = [
       { slug: 'resilience', title: '逆境に強い子を育てる — レジリエンスのエビデンス' },
     ],
     references: [
-      { label: 'Duckworth et al., 2007（グリット）', url: 'https://scholar.google.com/scholar?q=Duckworth+2007+grit+perseverance+passion+long-term+goals' },
-      { label: 'Credé et al., 2017（グリットのメタ分析）', url: 'https://scholar.google.com/scholar?q=Crede+Tynan+Harms+2017+grit+meta-analysis' },
-      { label: 'Duckworth & Quinn（Grit Scale）', url: 'https://scholar.google.com/scholar?q=Duckworth+Quinn+development+validation+short+grit+scale' },
+      { label: 'Duckworth et al., 2007（グリット）', url: 'https://pubmed.ncbi.nlm.nih.gov/17547490/' },
+      { label: 'Credé et al., 2017（グリットのメタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/27845531/' },
+      { label: 'Duckworth & Quinn, 2009（Grit Scale）', url: 'https://pubmed.ncbi.nlm.nih.gov/19205937/' },
     ],
   },
   {
@@ -2474,7 +2476,7 @@ export const terms: Term[] = [
     reading: 'ひはんてきしこう',
     english: 'Critical Thinking',
     short: '情報や意見をそのまま受け取らず、根拠・前提・別の見方を確かめながら考える力。相手を否定することではなく、よりよく判断するための思考です。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/critical-thinking.webp',
       alt: '子どもが情報の根拠を比べ、批判的思考で考えを整理する様子を表したイラスト',
@@ -2530,9 +2532,9 @@ export const terms: Term[] = [
       { slug: 'yomikikase', title: '読み聞かせと言葉の発達 — 「たくさん話す」より「やり取りする」' },
     ],
     references: [
-      { label: 'Facione（批判的思考のDelphi報告）', url: 'https://scholar.google.com/scholar?q=Facione+1990+critical+thinking+Delphi+report' },
-      { label: 'National Research Council（21世紀型スキル）', url: 'https://scholar.google.com/scholar?q=National+Research+Council+Education+for+Life+and+Work+critical+thinking' },
-      { label: 'Halpern（批判的思考教育）', url: 'https://scholar.google.com/scholar?q=Halpern+critical+thinking+instruction+transfer' },
+      { label: 'Facione, 1990（批判的思考のDelphi報告）', url: 'https://eric.ed.gov/?id=ED315423' },
+      { label: 'National Research Council, 2012（21世紀型スキル）', url: 'https://doi.org/10.17226/13398' },
+      { label: 'Halpern, 1998（批判的思考教育）', url: 'https://pubmed.ncbi.nlm.nih.gov/9572008/' },
     ],
   },
   {
@@ -2541,7 +2543,7 @@ export const terms: Term[] = [
     reading: 'らっかんせい',
     english: 'Optimism',
     short: '将来に良いことが起こりうると見通す傾向。困難を軽視することではなく、「やれることがある」と考える力として、レジリエンスとも関わります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/optimism.webp',
       alt: '子どもが困難の先に明るい見通しを持ち、楽観性を支えに進む様子を表したイラスト',
@@ -2597,9 +2599,9 @@ export const terms: Term[] = [
       { slug: 'resilience', title: '逆境に強い子を育てる — レジリエンスのエビデンス' },
     ],
     references: [
-      { label: 'Scheier & Carver（楽観性と健康）', url: 'https://scholar.google.com/scholar?q=Scheier+Carver+optimism+health+coping' },
-      { label: 'Carver et al.（楽観性の総説）', url: 'https://scholar.google.com/scholar?q=Carver+Scheier+optimism+review' },
-      { label: 'Seligman（説明スタイルと楽観性）', url: 'https://scholar.google.com/scholar?q=Seligman+learned+optimism+explanatory+style+children' },
+      { label: 'Scheier & Carver, 1985（楽観性と健康）', url: 'https://pubmed.ncbi.nlm.nih.gov/4029106/' },
+      { label: 'Carver et al., 2010（楽観性の総説）', url: 'https://pubmed.ncbi.nlm.nih.gov/20170998/' },
+      { label: 'Seligman, 1991（説明スタイルと楽観性）', url: 'https://www.penguinrandomhouse.com/books/163862/learned-optimism-by-martin-e-p-seligman-phd/' },
     ],
   },
   {
@@ -2608,7 +2610,7 @@ export const terms: Term[] = [
     reading: 'かんじょうちょうせい',
     english: 'Emotion Regulation',
     short: '感情をなくすのではなく、気づき、名前をつけ、状況に合う形で扱う力。かんしゃく、ストレス対処、対人関係の土台になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/emotion-regulation.webp',
       alt: '子どもが感情の波に気づき、呼吸や言葉で感情調整していく様子を表したイラスト',
@@ -2657,9 +2659,9 @@ export const terms: Term[] = [
       { slug: 'kanjou-control', title: 'かんしゃくとどう向き合うか — 感情のコントロールを育てる3つの土台' },
     ],
     references: [
-      { label: 'Gross, 1998（感情調整の総説）', url: 'https://scholar.google.com/scholar?q=Gross+1998+emotion+regulation+review' },
-      { label: 'Thompson（子どもの感情調整）', url: 'https://scholar.google.com/scholar?q=Thompson+emotion+regulation+development+children' },
-      { label: 'Gottman et al.（感情コーチング）', url: 'https://scholar.google.com/scholar?q=Gottman+1996+parental+meta-emotion+emotion+coaching' },
+      { label: 'Gross, 1998（感情調整の総説）', url: 'https://doi.org/10.1037/1089-2680.2.3.271' },
+      { label: 'Thompson, 1994（子どもの感情調整）', url: 'https://pubmed.ncbi.nlm.nih.gov/7984164/' },
+      { label: 'Gottman et al., 1996（感情コーチング）', url: 'https://doi.org/10.1037/0893-3200.10.3.243' },
     ],
   },
   {
@@ -2668,7 +2670,7 @@ export const terms: Term[] = [
     reading: 'じかんてきてんぼう',
     english: 'Time Perspective',
     short: '過去・現在・未来をどう見通し、今の行動と結びつけるかという心理的な枠組み。目標設定、自制心、主体性と関わります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/time-perspective.webp',
       alt: '子どもが過去・現在・未来をつなげて考え、時間的展望を育てる様子を表したイラスト',
@@ -2718,9 +2720,9 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'Zimbardo & Boyd, 1999（時間的展望）', url: 'https://scholar.google.com/scholar?q=Zimbardo+Boyd+1999+time+perspective+inventory' },
-      { label: 'Mischel（遅延満足と未来志向）', url: 'https://scholar.google.com/scholar?q=Mischel+delay+of+gratification+future+orientation+children' },
-      { label: 'Lens et al.（未来展望と動機づけ）', url: 'https://scholar.google.com/scholar?q=Lens+future+time+perspective+motivation+learning' },
+      { label: 'Zimbardo & Boyd, 1999（時間的展望）', url: 'https://doi.org/10.1037/0022-3514.77.6.1271' },
+      { label: 'Mischel et al., 1989（遅延満足と未来志向）', url: 'https://pubmed.ncbi.nlm.nih.gov/2658056/' },
+      { label: 'Lens et al., 2012（未来展望と動機づけ）', url: 'https://doi.org/10.1111/j.1468-5884.2012.00520.x' },
     ],
   },
   {
@@ -2729,7 +2731,7 @@ export const terms: Term[] = [
     reading: 'じょうどうちのう',
     english: 'Emotional Intelligence',
     short: '感情を知覚し、理解し、活用し、調整する力。共感・感情調整・対人関係と関わりますが、能力モデルと自己評価モデルを区別して見る必要があります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/emotional-intelligence.webp',
       alt: '子どもが自分と相手の感情を理解し、情動知能を使って関わる様子を表したイラスト',
@@ -2780,10 +2782,10 @@ export const terms: Term[] = [
       { slug: 'ijime', title: 'いじめにどう向き合うか — カギを握るのは「傍観者」' },
     ],
     references: [
-      { label: 'Salovey & Mayer, 1990（情動知能）', url: 'https://scholar.google.com/scholar?q=Salovey+Mayer+1990+emotional+intelligence' },
-      { label: 'Mayer, Salovey & Caruso（能力モデル）', url: 'https://scholar.google.com/scholar?q=Mayer+Salovey+Caruso+emotional+intelligence+ability+model' },
-      { label: 'Durlak et al.（SELのメタ分析）', url: 'https://scholar.google.com/scholar?q=Durlak+2011+social+emotional+learning+meta-analysis' },
-      { label: 'Petrides & Furnham（特性EIと能力EIの区別）', url: 'https://scholar.google.com/scholar?q=Petrides+Furnham+trait+emotional+intelligence+ability' },
+      { label: 'Salovey & Mayer, 1990（情動知能）', url: 'https://doi.org/10.2190/DUGG-P24E-52WK-6CDG' },
+      { label: 'Mayer, Salovey & Caruso, 2008（能力モデル）', url: 'https://pubmed.ncbi.nlm.nih.gov/18793038/' },
+      { label: 'Durlak et al., 2011（SELのメタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/21291449/' },
+      { label: 'Petrides & Furnham, 2001（特性EIと能力EIの区別）', url: 'https://doi.org/10.1002/per.416' },
     ],
   },
   {
@@ -2792,7 +2794,7 @@ export const terms: Term[] = [
     reading: 'せるふこんぱっしょん',
     english: 'Self-compassion',
     short: '失敗したときや苦しいときに、自分を責めすぎず、思いやりをもって受け止める力。自己肯定感とは違い、うまくいかない自分への関わり方に焦点があります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/self-compassion.webp',
       alt: '子どもが失敗した自分をやさしく受け止め、セルフ・コンパッションを育てる様子を表したイラスト',
@@ -2843,9 +2845,9 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'Neff, 2003（セルフ・コンパッション）', url: 'https://scholar.google.com/scholar?q=Neff+2003+self-compassion+scale' },
-      { label: 'Neff & Germer（セルフ・コンパッション介入）', url: 'https://scholar.google.com/scholar?q=Neff+Germer+self-compassion+intervention' },
-      { label: 'Bluth & Neff（青年期のセルフ・コンパッション）', url: 'https://scholar.google.com/scholar?q=Bluth+Neff+self-compassion+adolescents' },
+      { label: 'Neff, 2003（セルフ・コンパッション）', url: 'https://doi.org/10.1080/15298860309032' },
+      { label: 'Neff & Germer, 2013（セルフ・コンパッション介入）', url: 'https://pubmed.ncbi.nlm.nih.gov/23070875/' },
+      { label: 'Neff, Bluth et al., 2021（青年期のセルフ・コンパッション）', url: 'https://pubmed.ncbi.nlm.nih.gov/32125190/' },
     ],
   },
   {
@@ -2854,7 +2856,7 @@ export const terms: Term[] = [
     reading: 'まいんどふるねす',
     english: 'Mindfulness',
     short: '今この瞬間の体験に気づき、評価しすぎずに受け止める心のあり方。注意の調整、感情調整、ストレス対処と関わります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/mindfulness.webp',
       alt: '子どもが呼吸や体の感覚に気づき、今この瞬間に注意を向けるマインドフルネスを表したイラスト',
@@ -2906,10 +2908,10 @@ export const terms: Term[] = [
       { slug: 'resilience', title: '逆境に強い子を育てる — レジリエンスのエビデンス' },
     ],
     references: [
-      { label: 'Kabat-Zinn（マインドフルネス）', url: 'https://scholar.google.com/scholar?q=Kabat-Zinn+mindfulness+definition' },
-      { label: 'Bishop et al., 2004（操作的定義）', url: 'https://scholar.google.com/scholar?q=Bishop+2004+mindfulness+operational+definition' },
-      { label: 'Flook et al.（幼児向けマインドフルネス）', url: 'https://scholar.google.com/scholar?q=Flook+2015+mindfulness+kindness+curriculum+preschool' },
-      { label: 'Zenner et al.（学校でのマインドフルネスのメタ分析）', url: 'https://scholar.google.com/scholar?q=Zenner+mindfulness+based+interventions+schools+meta-analysis' },
+      { label: 'Kabat-Zinn, 2003（マインドフルネス）', url: 'https://doi.org/10.1093/clipsy.bpg016' },
+      { label: 'Bishop et al., 2004（操作的定義）', url: 'https://doi.org/10.1093/clipsy.bph077' },
+      { label: 'Flook et al., 2015（幼児向けマインドフルネス）', url: 'https://pubmed.ncbi.nlm.nih.gov/25383689/' },
+      { label: 'Zenner et al., 2014（学校でのマインドフルネスのメタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/25071620/' },
     ],
   },
   {
@@ -2918,7 +2920,7 @@ export const terms: Term[] = [
     reading: 'よういくすたいる',
     english: 'Parenting Style',
     short: '親の関わり方を、あたたかさと統制のバランスで整理する考え方。権威的・権威主義的・許容的・放任的などに分けて説明されます。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/parenting-style.webp',
       alt: '親子のあたたかさとルールのバランスを、養育スタイルとして明るく表したイラスト',
@@ -2970,9 +2972,9 @@ export const terms: Term[] = [
       { slug: 'jiko-ketteikan', title: '「自分で決める力」を育てる関わり方 — 自己肯定感と自律のエビデンス' },
     ],
     references: [
-      { label: 'Baumrind（養育スタイル）', url: 'https://scholar.google.com/scholar?q=Baumrind+parenting+styles+authoritative+authoritarian+permissive' },
-      { label: 'Maccoby & Martin（養育スタイルの整理）', url: 'https://scholar.google.com/scholar?q=Maccoby+Martin+parenting+styles+responsiveness+demandingness' },
-      { label: 'Steinberg（権威的養育と発達）', url: 'https://scholar.google.com/scholar?q=Steinberg+authoritative+parenting+adolescent+development' },
+      { label: 'Baumrind, 1966（養育スタイル）', url: 'https://doi.org/10.2307/1126611' },
+      { label: 'Maccoby & Martin, 1983（養育スタイルの整理）', url: 'https://ci.nii.ac.jp/ncid/BA01273829' },
+      { label: 'Steinberg, 2001（権威的養育と発達）', url: 'https://doi.org/10.1111/1532-7795.00001' },
     ],
   },
   {
@@ -2981,7 +2983,7 @@ export const terms: Term[] = [
     reading: 'よういくしゃかんじゅせい',
     english: 'Parental Sensitivity',
     short: '子どものサインに気づき、その意味を読み取り、タイミングよく応答する力。愛着や安全基地、共調整の土台になります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/parental-sensitivity.webp',
       alt: '養育者が子どもの小さなサインに気づき、やさしく応答する様子を表したイラスト',
@@ -3032,9 +3034,9 @@ export const terms: Term[] = [
       { slug: 'aichaku', title: '愛着と「安全基地」 — 子どもの心の土台のつくり方' },
     ],
     references: [
-      { label: 'Ainsworth（養育者感受性と愛着）', url: 'https://scholar.google.com/scholar?q=Ainsworth+maternal+sensitivity+attachment+secure+base' },
-      { label: 'De Wolff & van IJzendoorn（感受性と愛着のメタ分析）', url: 'https://scholar.google.com/scholar?q=De+Wolff+van+IJzendoorn+1997+sensitivity+attachment+meta-analysis' },
-      { label: 'Bakermans-Kranenburg et al.（感受性介入）', url: 'https://scholar.google.com/scholar?q=Bakermans-Kranenburg+maternal+sensitivity+attachment+interventions+meta-analysis' },
+      { label: 'Ainsworth, 1979（養育者感受性と愛着）', url: 'https://pubmed.ncbi.nlm.nih.gov/517843/' },
+      { label: 'De Wolff & van IJzendoorn, 1997（感受性と愛着のメタ分析）', url: 'https://pubmed.ncbi.nlm.nih.gov/9306636/' },
+      { label: 'Bakermans-Kranenburg et al., 2003（感受性介入）', url: 'https://pubmed.ncbi.nlm.nih.gov/12696839/' },
     ],
   },
   {
@@ -3043,7 +3045,7 @@ export const terms: Term[] = [
     reading: 'よそくかのうせい',
     english: 'Predictability',
     short: '次に何が起こるかを見通せること。予定・ルール・大人の反応が予測しやすいと、子どもは安心して行動しやすくなります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/predictability.webp',
       alt: '子どもが予定や流れを見通し、安心して次の行動に移る予測可能性を表したイラスト',
@@ -3095,9 +3097,9 @@ export const terms: Term[] = [
       { slug: 'fuan', title: '子どもの不安・こわがり — 「逃げ道」を作りすぎない関わり' },
     ],
     references: [
-      { label: 'Evans et al.（混沌と子どもの発達）', url: 'https://scholar.google.com/scholar?q=Evans+chaos+home+environment+child+development' },
-      { label: 'Fiese et al.（家族ルーティン）', url: 'https://scholar.google.com/scholar?q=Fiese+family+routines+rituals+child+development' },
-      { label: 'Shonkoff et al.（ストレスと安定した関係）', url: 'https://scholar.google.com/scholar?q=Shonkoff+stable+responsive+relationships+toxic+stress+children' },
+      { label: 'Evans et al., 2005（混沌と子どもの発達）', url: 'https://pubmed.ncbi.nlm.nih.gov/16008790/' },
+      { label: 'Fiese et al., 2002（家族ルーティン）', url: 'https://pubmed.ncbi.nlm.nih.gov/12561283/' },
+      { label: 'Shonkoff et al., 2012（ストレスと安定した関係）', url: 'https://pubmed.ncbi.nlm.nih.gov/22201156/' },
     ],
   },
   {
@@ -3106,7 +3108,7 @@ export const terms: Term[] = [
     reading: 'よきふあん',
     english: 'Anticipatory Anxiety',
     short: 'これから起こるかもしれない怖いことを考えて、不安が高まる状態。不安を避け続けると強まりやすく、段階的に慣れる支援と相性があります。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/anticipatory-anxiety.webp',
       alt: '子どもがこれからの不安を見通し、小さな段階で安心を増やしていく予期不安を表したイラスト',
@@ -3156,9 +3158,9 @@ export const terms: Term[] = [
       { slug: 'fuan', title: '子どもの不安・こわがり — 「逃げ道」を作りすぎない関わり' },
     ],
     references: [
-      { label: 'Craske et al.（エクスポージャーと不安）', url: 'https://scholar.google.com/scholar?q=Craske+exposure+therapy+inhibitory+learning+anxiety' },
-      { label: 'Kendall（子どもの不安へのCBT）', url: 'https://scholar.google.com/scholar?q=Kendall+child+anxiety+cognitive+behavioral+therapy' },
-      { label: 'Rapee et al.（子どもの不安）', url: 'https://scholar.google.com/scholar?q=Rapee+childhood+anxiety+avoidance+anticipatory+anxiety' },
+      { label: 'Craske et al., 2014（エクスポージャーと不安）', url: 'https://pubmed.ncbi.nlm.nih.gov/24864005/' },
+      { label: 'Kendall, 1994（子どもの不安へのCBT）', url: 'https://pubmed.ncbi.nlm.nih.gov/8034812/' },
+      { label: 'Rapee et al., 2009（子どもの不安）', url: 'https://pubmed.ncbi.nlm.nih.gov/19152496/' },
     ],
   },
   {
@@ -3167,7 +3169,7 @@ export const terms: Term[] = [
     reading: 'ゆにばーさるでざいんがくしゅう',
     english: 'Universal Design for Learning',
     short: '学び方の違いを前提に、教材の提示・表現・参加方法を複数用意する考え方。あとから個別対応するだけでなく、最初から学びやすく設計します。',
-    updated: '2026-08-11',
+    updated: '2026-12-29',
     heroImage: {
       src: '/glossary/universal-design-learning.webp',
       alt: '子どもたちが複数の方法で学びに参加するユニバーサルデザイン学習を表したイラスト',
@@ -3220,8 +3222,8 @@ export const terms: Term[] = [
     ],
     references: [
       { label: 'CAST（Universal Design for Learning）', url: 'https://www.cast.org/impact/universal-design-for-learning-udl' },
-      { label: 'Meyer, Rose & Gordon（UDLの理論）', url: 'https://scholar.google.com/scholar?q=Meyer+Rose+Gordon+Universal+Design+for+Learning' },
-      { label: 'Rose & Meyer（UDLと学習者の多様性）', url: 'https://scholar.google.com/scholar?q=Rose+Meyer+universal+design+for+learning+learners+differences' },
+      { label: 'Meyer, Rose & Gordon, 2014（UDLの理論）', url: 'https://publishing.cast.org/catalog/books-products/universal-design-for-learning-meyer-rose-gordon' },
+      { label: 'Rose & Meyer, 2002（UDLと学習者の多様性）', url: 'https://eric.ed.gov/?id=ED466086' },
     ],
   },
 ];
