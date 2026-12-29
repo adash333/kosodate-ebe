@@ -171,6 +171,7 @@ export function getRoutes(): PageMeta[] {
 /**
  * ビルド時の内容検査。問題があれば説明文の配列を返す（prerender.mjs がビルドを失敗させる）。
  * - 読み物・用語解説の参考文献が検索結果へのリンクになっていないか（一次資料へ直接リンクする決まり）
+ * - 読み物の参考文献の url が、執筆者ブログの論文解説（二次資料）になっていないか
  * - 関連用語の slug が用語解説に実在するか
  */
 export function contentProblems(): string[] {
@@ -181,6 +182,9 @@ export function contentProblems(): string[] {
     for (const r of a.references) {
       if (!/^https?:\/\//.test(r.url)) problems.push(`${a.slug}: 参考文献のURLが不正です（${r.url}）`);
       if (searchLink.test(r.url)) problems.push(`${a.slug}: 参考文献が検索結果へのリンクです（${r.label}）`);
+      if (r.commentaryUrl && (!/^https?:\/\//.test(r.commentaryUrl) || searchLink.test(r.commentaryUrl))) problems.push(`${a.slug}: 解説記事のURLが不正です（${r.commentaryUrl}）`);
+      // 執筆者ブログの論文解説は commentaryUrl に置く（url は原典）。論文解説ではない体験記などは label を「執筆者ブログ：」で始める。
+      if (/risan\.jpn\.org/.test(r.url) && !r.label.startsWith('執筆者ブログ')) problems.push(`${a.slug}: 参考文献の url が解説記事です。原典に直接リンクし、解説記事は commentaryUrl に入れてください（${r.label}）`);
     }
     for (const t of a.relatedTerms ?? []) {
       if (!termSlugs.has(t.slug)) problems.push(`${a.slug}: 関連用語 ${t.slug} が用語解説にありません`);

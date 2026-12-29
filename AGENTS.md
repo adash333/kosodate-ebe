@@ -69,7 +69,7 @@ npm run data
 - ルーティングを増やす場合は、静的配信とGitHub Pages fallbackの挙動も確認してください。
 - AdSense のスクリプトは `index.html` にあり、`src/entry-server.tsx` の `PageMeta.noAds` を付けたページ（お問い合わせ・検索・404・法務・運営者情報・執筆者）では、プリレンダリング時に `scripts/prerender.mjs` が取り除きます。本文のないページを増やすときは `noAds: true` を付けてください。
 - 読み物と用語解説の参考文献は、論文（PubMed・DOI）や公的機関・出版社のページに直接リンクしてください。検索結果へのリンク（Google Scholar など）は使いません。`npm run build` が検査し（`src/entry-server.tsx` の `contentProblems()`）、見つかるとビルドを失敗させます。読み物の `relatedTerms` に用語解説にない slug があるときも失敗します。
-- 読み物ページの「原典を探す（Google Scholar）」リンクは、参考文献のリンク先が日本語の解説記事（risan.jpn.org）のときだけ表示します（`src/components/Articles.tsx` の `isCommentary`）。原典に直接リンクしている文献には付けません。
+- 読み物の参考文献の `url` は原典にします。執筆者ブログ（risan.jpn.org）の解説記事があるときは `commentaryUrl` に入れると、原典のリンクの横に「日本語の解説記事」として表示されます（`src/components/Articles.tsx`）。`url` に解説記事を入れるとビルドが失敗します。論文解説ではない体験記などを載せるときは、label を「執筆者ブログ：」で始めてください。
 - 結果カードと悩み別ガイドの「関連する読み物・用語解説」は、タグの部分一致で選んでいます（`src/related.ts`）。別の語の一部に一致してしまう組み合わせ（例: 「しつけ」と「寝かしつけ」）は `FALSE_FRIENDS` に足してください。
 - デザイン変更は `src/styles.css` に集約されています。既存の穏やかなトーン、モバイル前提のレイアウト、カードUIに合わせてください。
 - `doc/prompt/` は作業履歴です。機能実装や通常の修正では、必要がない限り更新しないでください。

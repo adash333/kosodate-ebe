@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-08-24",
-  "count": 184,
+  "generatedAt": "2026-12-29",
+  "count": 185,
   "items": [
     {
       "id": "194",
@@ -1612,6 +1612,34 @@
       "finding": "明らかに正しい答えでも、多数派に合わせて誤答してしまう「同調」が起きます。",
       "advice": "流されない力は、家で「違っても言える」経験から育ちます。",
       "nextStep": "家族で少数意見を歓迎する場面を、意識して作りましょう。"
+    },
+    {
+      "id": "123",
+      "title": "結婚と離婚",
+      "author": "Gottman",
+      "year": 1992,
+      "citation": "Gottman JM, Levenson RW. Marital processes predictive of later dissolution: behavior, physiology, and health. J Pers Soc Psychol. 1992 Aug;63(2):221-33. doi: 10.1037//0022-3514.63.2.221. PMID: 1403613.",
+      "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/1403613/",
+      "blogUrl": null,
+      "youtubeUrl": "https://www.youtube.com/@evilab/search?query=%E7%B5%90%E5%A9%9A%E3%81%A8%E9%9B%A2%E5%A9%9A",
+      "categories": [
+        "family"
+      ],
+      "tags": [
+        "夫婦",
+        "夫婦関係",
+        "ケンカ",
+        "コミュニケーション",
+        "家庭環境"
+      ],
+      "ageBands": [
+        "preschool",
+        "elementary",
+        "teen"
+      ],
+      "finding": "73組の夫婦を1983年と1987年に調べた研究では、やり取りの調整がうまくいっていない夫婦は、否定的な感情の表現が多く、防御的な態度や、かたくなさ・会話から引いてしまう様子が目立ち、結婚の満足度が低く、別居や離婚を考える割合も高いことが報告されました。",
+      "advice": "意見がぶつかるのは、どの夫婦にもあることです。大切なのは、言い返して身を守ったり、黙って引いてしまったりを続けないことだと考えられます。",
+      "nextStep": "意見が違っても、まず「あなたはそう思うんだね」と一度受け止めてから話してみましょう。"
     },
     {
       "id": "122",

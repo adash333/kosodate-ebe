@@ -16,11 +16,6 @@ function linkify(text: string) {
 
 // 現在の記事と関連度が高い記事を最大3件抽出する。
 // タイトル・リードに共通する単語（2文字以上）の数で簡易スコアリング。
-// 参考文献のリンク先が、原典ではなく運営者による日本語の解説記事かどうか。
-function isCommentary(url: string): boolean {
-  return /^https?:\/\/risan\.jpn\.org\//.test(url);
-}
-
 function relatedArticles(current: Article, limit = 3): Article[] {
   const published = articles.filter((a) => isPublished(a) && a.slug !== current.slug);
   const src = (current.title + ' ' + current.lead).split(/[\s、。,.\-・/／\n]+/).filter((t) => t.length >= 2);
@@ -111,32 +106,25 @@ export function ArticleView({ article }: { article: Article }) {
 
       <h3>参考にした研究</h3>
       <p className="refs-note muted">
-        {article.references.some((r) => isCommentary(r.url))
-          ? '論文や公的機関のページに直接リンクしています。日本語の解説記事にリンクしている研究には、原典（英語論文）を探せる Google Scholar 検索へのリンクを添えています。'
-          : '各研究の原典（論文や公的機関のページ）に直接リンクしています。'}
+        各研究の原典（論文や公的機関のページ）に直接リンクしています。
+        {article.references.some((r) => r.commentaryUrl) && '執筆者による日本語の解説記事があるものには、そのリンクも添えています。'}
       </p>
       <ul className="refs">
-        {article.references.map((r, i) => {
-          // 原典に直接リンクしている文献には、検索リンクを付けない。
-          // 解説記事へのリンクのときだけ、ラベルの書誌部分（「（」より前）で原典を検索できるようにする。
-          const query = r.label.split('（')[0].trim();
-          const scholarUrl = `https://scholar.google.com/scholar?q=${encodeURIComponent(query)}`;
-          return (
-            <li key={i}>
-              <a href={r.url} target="_blank" rel="noopener noreferrer">
-                {r.label}
-              </a>
-              {isCommentary(r.url) && (
-                <>
-                  <span className="ref-sep"> ／ </span>
-                  <a className="ref-scholar" href={scholarUrl} target="_blank" rel="noopener noreferrer">
-                    原典を探す（Google Scholar）
-                  </a>
-                </>
-              )}
-            </li>
-          );
-        })}
+        {article.references.map((r, i) => (
+          <li key={i}>
+            <a href={r.url} target="_blank" rel="noopener noreferrer">
+              {r.label}
+            </a>
+            {r.commentaryUrl && (
+              <>
+                <span className="ref-sep"> ／ </span>
+                <a className="ref-commentary" href={r.commentaryUrl} target="_blank" rel="noopener noreferrer">
+                  日本語の解説記事
+                </a>
+              </>
+            )}
+          </li>
+        ))}
       </ul>
 
       {article.relatedTerms && article.relatedTerms.length > 0 && (
