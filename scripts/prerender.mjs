@@ -11,6 +11,10 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
+// 公開日（publish）の判定を日本時間で行う。GitHub Actions の実行環境は UTC なので、
+// 朝 6:15 JST（= 前日 21:15 UTC）の定期ビルドが、その日に公開日を迎えた記事を取りこぼさないようにする。
+process.env.TZ = 'Asia/Tokyo';
+
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 const DIST = join(ROOT, 'dist');
